@@ -1,0 +1,24 @@
+{
+  "name": "vg-camera",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.13.1",
+    "@simonwep/selection-js": "^2.1.0",
+    "core-js": "^3.9.1",
+    "dayjs": "^1.10.5",
+    "nuxt": "^2.15.3",
+    "nuxtjs-mdi-font": "^1.0.2",
+    "vue-selection": "0.0.5",
+    "vue-session": "^1.0.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/vuetify": "^1.11.3"
+  }
+}
