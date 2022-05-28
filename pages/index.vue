@@ -120,6 +120,17 @@ export default {
             this.password = r.p;
             this.rememberMe = true;
         }
+
+         if (this.$route.query.portal_login !== undefined && this.$session.has('vg-portal')) {
+            let ss = this.$session.get('vg-portal');
+            if (ss.has_acc == true) {
+                this.username = ss.username;
+                this.password = ss.password;
+                setTimeout(() => {
+                    this.doLogin();  
+                }, 500);
+            }
+        }
     }
 }
 </script>

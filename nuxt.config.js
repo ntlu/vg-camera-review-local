@@ -5,7 +5,8 @@ export default {
   ssr: false,
   server: {
     port: 8000, // default: 3000
-    host: '0.0.0.0' // default: localhost
+    // host: '0.0.0.0' // default: localhost
+    host: 'gmo021.cansportsvg.com' // default: localhost
   },
   // Target: https://go.nuxtjs.dev/config-target
   target: 'static',
