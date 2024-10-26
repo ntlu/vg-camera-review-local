@@ -1,12 +1,14 @@
 <template>
-<v-app>
-    <v-main>
-        <v-container>
-            <nuxt />
+    <v-app>
+  
+      <v-main style="background: url(clean-bg.jpg); background-size: cover">
+        <!-- <VersionChecker app-name="vg-pab"></VersionChecker> -->
+        <v-container class="fill-height" fluid>
+          <nuxt />
         </v-container>
-    </v-main>
-</v-app>
-</template>
+      </v-main>
+    </v-app>
+  </template>
 
 <script>
 export default {

@@ -4,7 +4,7 @@ export default {
   // Disable server-side rendering: https://go.nuxtjs.dev/ssr-mode
   ssr: false,
   server: {
-    port: 8000, // default: 3000
+    port: 3045, // default: 3000
     // host: '0.0.0.0' // default: localhost
     host: 'gmo021.cansportsvg.com' // default: localhost
   },
@@ -14,9 +14,9 @@ export default {
     base: '/camera/admin',
   },
   generate: {
-    dir: '../../camera/admin',
+    dir: 'dist',  
   },
-
+ 
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
     titleTemplate: '%s - VG photo review',
@@ -55,7 +55,11 @@ export default {
   ],
 
   // Modules: https://go.nuxtjs.dev/config-modules
-  modules: ['@nuxtjs/axios'],
+  modules: ["@nuxtjs/axios", "nuxt-i18n"],
+  i18n: {
+    defaultLocale: "en",
+    vueI18nLoader: true,
+  },
 
   // Vuetify module configuration: https://go.nuxtjs.dev/config-vuetify
   vuetify: {

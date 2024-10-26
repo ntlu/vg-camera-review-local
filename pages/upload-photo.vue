@@ -130,15 +130,15 @@ export default {
     },
     computed: {
         footNoteComp() {
-            if (this.$session.has('camera-auth')) {
-                let _e = this.$session.get('camera-auth');
+            if (this.$session.has('camera')) {
+                let _e = this.$session.get('camera');
                 return `${_e.empno}|${_e.name}|${_e.dept}|${this.getFullDate()}`;
             }
         },
     },
     mounted() {
-        if (this.$session.has('camera-auth')) {
-            this.activeUser = this.$session.get('camera-auth');
+        if (this.$session.has('camera')) {
+            this.activeUser = this.$session.get('camera');
         }
     }
 }

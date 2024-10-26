@@ -13,7 +13,10 @@
     "@simonwep/selection-js": "^2.1.0",
     "core-js": "^3.9.1",
     "dayjs": "^1.10.5",
+    "i18n": "^0.13.3",
+    "masonry-layout": "^4.2.2",
     "nuxt": "^2.15.3",
+    "nuxt-i18n": "^6.27.0",
     "nuxtjs-mdi-font": "^1.0.2",
     "vue-selection": "0.0.5",
     "vue-session": "^1.0.0"
