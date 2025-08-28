@@ -1,6 +1,15 @@
 import colors from 'vuetify/es5/util/colors'
 
 export default {
+  publicRuntimeConfig: {
+    isDev: false,
+    globalUserApi:
+    process.env.GLOBAL_USER_API ||
+    "http://gmo021.cansportsvg.com/api/global-user/",
+    storageUrl:
+    process.env.STORAGE_URL ||
+    "http://gmo021.cansportsvg.com/api/storage/app/",
+  },
   // Disable server-side rendering: https://go.nuxtjs.dev/ssr-mode
   ssr: false,
   server: {

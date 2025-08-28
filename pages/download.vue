@@ -102,9 +102,6 @@
                         </span>
                     </div>
                     <div v-else-if="preview.type === 'video'" style="position: relative">
-                        <!-- <v-btn class="mb-3" color="error" @click="closeOverlay()">
-                            {{$t("Close")}}
-                        </v-btn> </br> -->
                         <div @contextmenu.prevent style="position: relative; display: inline-block; max-width: 90%; max-height: 90vh;">
                             <video ref="videoPlayer" :src="previewPhotoComp" @loadeddata="setDuration" @canplaythrough="setDuration" @timeupdate="updateProgress" style="max-width: 90%; max-height: 90vh;">
                             </video>
@@ -406,7 +403,7 @@ export default {
             let shortUrlVideo = url.split("camera-storage/")[1]; 
             console.log("shortUrlVideo", shortUrlVideo);
             
-            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
             console.log("this.iframeUrl", this.iframeUrl);
             
             this.dialogIframeWm = true;
@@ -416,8 +413,8 @@ export default {
             console.log("folderImg", folderImg);
             
             // Gán URL động vào iframeUrl
-            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
-            console.log("this.iframeUrl", this.iframeUrl);
+            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            console.log("this.iframeUrlvg", this.iframeUrl);
             
             this.dialogIframeWm = true;
         },

@@ -66,7 +66,9 @@
 </template>
 
 <script>
+
 export default {
+
     data() {
         return {
             activeUser: {},
@@ -76,7 +78,7 @@ export default {
             items: [{
                 icon: 'mdi-monitor-dashboard',
                 title: 'Dashboard',
-                to: './dashboard',
+                to: './',
                 role: ['review', 'admin']
             }, 
             // {
@@ -93,6 +95,14 @@ export default {
         } 
     }, 
     methods: {
+        showSnackBar(msg, timeout) {
+            this.snackBar = true;
+            this.snackBarText = msg;
+            setTimeout(() => {
+                this.snackBar = false;
+                this.snackBarText = null;
+            }, timeout);
+        },
         // doLogout() {
         //     let c = confirm('Are you sure ?');
         //     if (c) {

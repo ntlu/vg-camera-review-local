@@ -12,8 +12,8 @@
             >mdi-progress-download</v-icon
             >
             <v-card-text class="text-center">
-                <p style="font-size: 20px; font-weight: bold;">Kéo và thả hình ảnh vào đây hoặc</p>
-                <v-btn class="btn-grad" @click="$refs.fileInput.$refs.input.click()">Chọn file để tải lên</v-btn>
+                <p style="font-size: 20px; font-weight: bold;"> Drag and Drop photos/video here or</p>
+                <v-btn class="btn-grad" @click="$refs.fileInput.$refs.input.click()">Browse files / folder</v-btn>
                 <v-file-input
                 ref="fileInput"
                 accept="image/*"
@@ -37,7 +37,7 @@
                 v-model="contrast"
                 min="0"
                 max="200"
-                label="Độ tương phản"
+                label="Contrast"
                 @input="applyFilters"
                 ></v-slider>
             </v-col>
@@ -46,15 +46,15 @@
                 v-model="brightness"
                 min="0"
                 max="200"
-                label="Độ sáng"
+                label="Brightness"
                 @input="applyFilters"
                 ></v-slider>
             </v-col>
             <v-col cols="12">
-                <v-btn v-if="!isCropMode" @click="toggleCropMode">Cắt</v-btn>
-                <v-btn v-if="isCropMode" @click="confirmCrop">Xác nhận cắt</v-btn> 
+                <v-btn v-if="!isCropMode" @click="toggleCropMode">Crop</v-btn>
+                <v-btn v-if="isCropMode" @click="confirmCrop">Confirm crop</v-btn> 
             </v-col>
-            <v-btn color="primary" block @click="saveImage">Lưu</v-btn>
+            <v-btn color="primary" block @click="saveImage">Save</v-btn>
         </v-row>
     </v-col>
 </v-row>
@@ -62,6 +62,7 @@
 
 <script>
 export default {
+    layout: 'defaultD',
     data() {
         return {
             contrast: 100,

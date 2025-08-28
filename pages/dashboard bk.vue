@@ -73,7 +73,16 @@
 
 <template>
     <v-container style="max-width: 100%; padding: 2px;">
-        <VfaAppFlow v-show="false" ref="AppFlow" appCode="camera"  @sendAppFlow="handleAppFlow"></VfaAppFlow>
+        <!-- <VfaAppFlow v-show="false" ref="AppFlow" appCode="camera"  @sendAppFlow="handleAppFlow"></VfaAppFlow> -->
+        <VfaAppFlow
+        v-if="activeUser && 'empno' in activeUser"
+        v-show="false"
+        ref="AppFlow"
+        appCode="camera"
+        :empno="activeUser.empno"
+        :location="activeUser.location"
+        @sendAppFlow="handleAppFlow"
+        ></VfaAppFlow>
         
         <v-card outlined class="mx-auto" :class="$vuetify.breakpoint.xs ? 'mt-0' : ($vuetify.breakpoint.sm ? 'mt-1' : 'mt-3')">
             <!-- Sử dụng v-row và v-col để responsive phần header và filter -->
@@ -267,7 +276,7 @@
 
 <script>
 import auth from '~/components/auth';
-import VfaAppFlow from "../../../@global-component/vfa-updated"; //vfa-app-flow
+import VfaAppFlow from "../../../@global-component/vfa-updated2"; //vfa-app-flow
 export default {
     components: {VfaAppFlow, auth},
     data() {
@@ -289,9 +298,7 @@ export default {
     },
     
     methods: {
-        isReviewButtonDisabled(item) {
-            // console.log("items", item);
-            
+        isReviewButtonDisabled__(item) {
             // Nếu user có vai trò admin hoặc là chủ của item
             if (this.appRoleComp === 'admin' || this.activeUser.empno === item.empno) {
                 return false;
@@ -333,7 +340,7 @@ export default {
             return true; 
         },
         
-        isEmpInLevel2Flow(empno, appFlowLevel) {
+        isEmpInLevel2Flow__(empno, appFlowLevel) {
             if (!appFlowLevel || !appFlowLevel.managers) {
                 return false; 
             }
@@ -345,17 +352,38 @@ export default {
             }
             return false;
         },
-        
-        isDeptInAppFlow(dept, appFlow, empno) {
-            for (let level of appFlow) {
-                for (let manager of level.managers) {
-                    if (manager.dept.includes(dept) && manager.empno === empno) {
-                        return true;
-                    }
-                }
-            }
+
+        isReviewButtonDisabled(item) {
+        // Nếu user có vai trò admin hoặc là chủ của item
+        if (this.appRoleComp === 'admin' || this.activeUser.empno === item.empno) {
             return false;
-        },
+        }
+        // Kiểm tra trạng thái 'waiting'
+        if (item.status === 'waiting' && this.hasManagerPermission(item.dept, this.dataAppFlow[0])) {
+            return false;
+        }
+        // Kiểm tra trạng thái 'review'
+        if (item.status === 'review' && this.hasManagerPermission(item.dept, this.dataAppFlow[1])) {
+            return false;
+        }
+        // Kiểm tra trạng thái 'approve' hoặc 'decline'
+        if ((item.status === 'approve' || item.status === 'decline') && this.hasManagerPermission(item.dept)) {
+            return false;
+        }
+        return true;
+    },
+
+    hasManagerPermission(dept, flowLevel) {
+        if (!flowLevel || !flowLevel.managers) {
+            return false;
+        }
+
+        return flowLevel.managers.some(manager => 
+            manager.empno === this.activeUser.empno ||
+            (manager.dept.includes(dept) && manager.deputies?.some(deputy => deputy.empno === this.activeUser.empno && deputy.status === true))
+        );
+    },
+        
         handleAppFlow(appFlow) {
             this.dataAppFlow = appFlow.map((item, index) => ({
                 level: "level" + (index + 1),
@@ -366,6 +394,7 @@ export default {
                         name: x.name,
                         dept: x.dept_code,
                         high_dept: x.division_code,
+                        deputies: x.deputies,
                     };
                 }),
             }));
@@ -529,18 +558,6 @@ export default {
             })
             .filter(item => {
                 // Lọc theo từ khóa tìm kiếm
-                return item.name.toLowerCase().includes(search) ||
-                item.empno.toLowerCase().includes(search) ||
-                item.xid.toString().includes(search) ||
-                item.username.toLowerCase().includes(search) ||
-                item.dept.toLowerCase().includes(search);
-            });
-        },
-        
-        
-        filteredData_() {
-            const search = this.search.toLowerCase();
-            return this.renderData.filter(item => {
                 return item.name.toLowerCase().includes(search) ||
                 item.empno.toLowerCase().includes(search) ||
                 item.xid.toString().includes(search) ||
