@@ -1,0 +1,686 @@
+<template>
+    <v-container style="max-width: 100%; padding: 2px;">
+        <VfaAppFlow
+        v-if="activeUser && 'empno' in activeUser"
+        v-show="false"
+        ref="AppFlow"
+        appCode="camera"
+        :empno="activeUser.empno"
+        :location="activeUser.location"
+        @sendAppFlow="handleAppFlow"
+        ></VfaAppFlow>
+        
+        <v-card outlined class="mx-auto" :class="$vuetify.breakpoint.xs ? 'mt-0' : ($vuetify.breakpoint.sm ? 'mt-1' : 'mt-3')">
+            <!-- Sử dụng v-row và v-col để responsive phần header và filter -->
+            <v-card-title class="d-flex justify-space-between" style="flex-wrap: wrap;" :class="$vuetify.breakpoint.xs ? 'pa-0' : ($vuetify.breakpoint.sm ? 'pa-1' : '')">
+                
+                <v-col cols="6" :style="$vuetify.breakpoint.xs ? 'padding: 2px;' : ($vuetify.breakpoint.sm ? 'padding: 4px;' : '')">
+                    <div class="text-uppercase font-weight-light d-flex justify-space-between">
+                        <!-- Chuyển đổi giữa v-btn-toggle và v-select dựa trên kích thước màn hình -->
+                        <v-btn-toggle dense v-model="filterToggle" style="color: white" class="d-flex flex-wrap" v-if="$vuetify.breakpoint.mdAndUp">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 0 ? false : true" color="success">
+                                {{ $t("Approve") }}
+                            </v-btn>
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 1 ? false : true" color="orange">
+                                {{ $t("Waiting PS")}} <span class="error--text">( {{ waitingPSComp }} )</span>
+                            </v-btn>
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 2 ? false : true" color="blue" :class="(waitingBadgeComp)?'pl-5':''">
+                                {{ $t('Waiting dept') }} <span class="error--text">( {{ waitingBadgeComp }} )</span>
+                            </v-btn>
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 3 ? false : true" color="error">
+                                {{ $t('Decline') }}
+                            </v-btn>
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 4 ? false : true" color="primary">
+                                {{ $t('All') }}
+                            </v-btn>
+                        </v-btn-toggle>
+                        
+                        <!-- Chuyển sang v-select nếu là thiết bị di động -->
+                        <v-select class="pt-1 mr-2" hide-detail  v-if="$vuetify.breakpoint.mdAndDown" v-model="filterToggle" :items="filterOptions" item-text="label" item-value="value" dense outlined>
+                        </v-select>
+                    </div>
+                </v-col>
+                
+                
+                <!-- Tìm kiếm -->
+                <v-col cols="6" sm="6" m class="d-flex justify-end" :style="$vuetify.breakpoint.xs ? 'padding: 2px;' : ($vuetify.breakpoint.sm ? 'padding: 4px;' : '')">
+                    <v-text-field
+                    v-model="search"
+                    outlined
+                    dense
+                    hide-details
+                    :label="$t('search')"
+                    style="max-width: 200px;"
+                    ></v-text-field>
+                    
+                    <v-btn
+                    @click="getData()"
+                    class="ml-2"
+                    color="success"
+                    >
+                    <v-icon>
+                        mdi-reload
+                    </v-icon>
+                    <span v-if="$vuetify.breakpoint.mdAndUp">{{$t('Update')}}</span>
+                </v-btn>
+                
+            </v-col>
+        </v-card-title>
+        
+        <v-divider></v-divider>
+        
+        <!-- Bảng dữ liệu -->
+        <div>
+            <v-row>
+                <v-col cols="12">
+                    <v-data-table :headers="headers" :items="filteredData" :footer-props="{ 'items-per-page-text': $t('Rows per page') }">
+                        <template v-slot:[`header.username`]>
+                            {{ $t("Taken by") }}
+                        </template>
+                        <template v-slot:[`header.dept`]>
+                            <div class="d-flex" style="align-items: center">
+                                {{ $t("From dept") }} 
+                                <v-select
+                                v-model="selectedDept"
+                                style="max-width: 111px; height: 34px; margin-left: 5px; font-size: 12px;"
+                                hide-details
+                                dense clearable
+                                :items="itemsFilterDept"
+                                :label="$t('Filter Dept')"
+                                class="small-label"
+                                ></v-select>
+                            </div>
+                        </template>
+                        
+                        <template v-slot:[`item.reason`]="{ item }">
+                            <v-tooltip top color="black">
+                                <template v-slot:activator="{ on, attrs }">
+                                    <v-btn text v-bind="attrs" v-on="on" small label color="primary" class="mb-1;" style="padding: 0">
+                                        <span style="max-width: 180px" class="d-inline-block text-truncate">
+                                            {{
+                                                Array.isArray(item.reason)
+                                                ? item.reason.map(x => x[$i18n.locale]).join(', ')
+                                                : ''
+                                            }}
+                                        </span>
+                                    </v-btn>
+                                </template>
+                                <span
+                                v-for="(reason, index) in (Array.isArray(item.reason) ? item.reason : [])"
+                                :key="index"
+                                >
+                                <span>{{ reason[$i18n.locale] }}</span>
+                                <!-- Thêm dấu ',' nếu không phải phần tử cuối cùng -->
+                                <span v-if="index < item.reason.length - 1">, </span>
+                                <!-- Thêm xuống hàng nếu không phải phần tử cuối cùng -->
+                                <br v-if="index < item.reason.length - 1" />
+                            </span>
+                        </v-tooltip>
+                    </template>
+                    
+                    <template v-slot:[`item.xid`]="{ item }">
+                        <span >{{ item.pid }}</span>
+                    </template>
+                    <template v-slot:[`item.count_img`]="{ item }">
+                        <div class="d-flex">
+                            <div v-if="item.count_img"> 
+                                <v-icon color="blue">mdi-image</v-icon> 
+                                <strong>{{ item.count_img }}</strong>
+                            </div>
+                            
+                            <div v-if="item.count_video" style="margin-left: 10px;"> 
+                                <v-icon color="orange">mdi-video</v-icon> 
+                                <strong>{{ item.count_video }}</strong>
+                            </div>
+                        </div>
+                    </template>
+                    <template v-slot:[`item.username`]="{ item }">
+                        <span class="text-uppercase">{{ item.empno }} - {{ item.name }}</span>
+                    </template>
+                    <template v-slot:[`item.status`]="{ item }">
+                        <v-tooltip bottom color="black" v-if="getApprovers(item).length > 0">
+                            <template v-slot:activator="{ on, attrs }">
+                                <v-chip 
+                                    v-bind="attrs"
+                                    v-on="on"
+                                    class="text-capitalize" 
+                                    small 
+                                    :color="(item.status === 'waiting')?'primary':(item.status === 'review')?'orange':(item.status === 'decline')?'error':'success'" 
+                                    dark
+                                >
+                                    {{item.status === 'waiting' ? $t('Waiting dept') : item.status === 'review' ? $t('Waiting PS') : item.status === 'decline' ? $t('Decline') : $t('Approved')}}
+                                </v-chip>
+                            </template>
+                            <div v-for="(name, index) in getApprovers(item)" :key="index">
+                                {{ name }}
+                            </div>
+                        </v-tooltip>
+                        <v-chip v-else class="text-capitalize" small :color="(item.status === 'waiting')?'primary':(item.status === 'review')?'orange':(item.status === 'decline')?'error':'success'" dark>
+                            {{item.status === 'waiting' ? $t('Waiting dept') : item.status === 'review' ? $t('Waiting PS') : item.status === 'decline' ? $t('Decline') : $t('Approved')}}
+                        </v-chip>
+                    </template>
+                    
+                    <template v-slot:[`item.dept_logs`]="{ item }">
+                        <small v-if="item.jDeptLogs" class="text-capitalize">
+                            {{ item.jDeptLogs.who }} {{ item.jDeptLogs.name ? '- ' + item.jDeptLogs.name : '' }} <br> {{ item.jDeptLogs.when }}
+                            <br v-if="item.jDeptLogs.reason" />
+                            <v-tooltip bottom color="black">
+                                <template v-slot:activator="{ on, attrs }">
+                                    <span
+                                    v-bind="attrs"
+                                    v-on="on"
+                                    class="red--text tooltip-text"
+                                    >
+                                    {{ item.jDeptLogs.reason }}
+                                </span>
+                            </template>
+                            <span>
+                                {{ item.jDeptLogs.reason }}
+                            </span>
+                        </v-tooltip>
+                    </small> 
+                </template>
+                
+                <template v-slot:[`item.ps_logs`]="{ item }">
+                    <small v-if="item.jPsLogs" class="text-capitalize">
+                        <!-- {{ item.jPsLogs.who }} <br>{{ item.jPsLogs.when }} -->
+                        {{ item.jPsLogs.who }} {{ item.jPsLogs.name ? '- ' + item.jPsLogs.name : '' }} <br> {{ item.jPsLogs.when }}
+                        <br v-if="item.jPsLogs.reason" />
+                        <v-tooltip bottom color="black">
+                            <template v-slot:activator="{ on, attrs }">
+                                <span
+                                v-bind="attrs"
+                                v-on="on"
+                                class="red--text tooltip-text"
+                                >
+                                {{ item.jPsLogs.reason }}
+                            </span>
+                        </template>
+                        <span>
+                            {{ item.jPsLogs.reason }}
+                        </span>
+                    </v-tooltip>
+                </small> 
+            </template>
+            
+            <template v-slot:[`item.pid`]="{ item }">
+                <v-btn 
+                :disabled="isReviewButtonDisabled(item)" 
+                small 
+                color="primary" 
+                :to="`/review?pid=${item.pid}`"
+                >
+                {{$t('Review')}}
+            </v-btn>
+        </template>
+    </v-data-table>
+</v-col>
+</v-row>
+
+<v-snackbar v-model="snackBar" right bottom color="deep-purple accent-4" elevation="24">
+    {{ snackBarText }}
+</v-snackbar>
+</div>
+</v-card>
+
+</v-container>
+</template>
+
+<script>
+    
+    import VfaAppFlow from "../../../@global-component/vfa-updated2"; //vfa-app-flow
+    export default {
+        components: {VfaAppFlow},
+        data() {
+            return {
+                api: 'http://gmo021.cansportsvg.com/api/camera-api/',
+                showTooltip: false,
+                search:"",
+                snackBar: false,
+                snackBarText: null,
+                filterToggle: 0,
+                filterType: "photo",
+                activeUser: null,
+                items: [],
+                dataAppFlow: [],
+                managerPS: [],
+                selectedDept: null,
+                itemsFilterDept: [],
+            }
+        },
+        
+        methods: {
+
+            isReviewButtonDisabled(item) {
+                // Nếu user có vai trò admin hoặc là chủ của item
+                if (this.appRoleComp === 'admin' || this.activeUser.empno === item.empno) {
+                    return false;
+                }
+
+                let dataFlow = item.dataFlow;
+                if (typeof dataFlow === 'string') {
+                    try {
+                        dataFlow = JSON.parse(dataFlow);
+                    } catch (e) {
+                        dataFlow = null;
+                    }
+                }
+                if (!Array.isArray(dataFlow) || dataFlow.length === 0) return true;
+
+                const empno = this.activeUser.empno;
+                const dept = item.dept;
+
+                // Hàm kiểm tra quyền dựa trên level flow
+                const checkPermission = (level) => {
+                    if (!level || !level.managers) return false;
+                    return level.managers.some(manager => {
+                        const isManager = manager.empno === empno;
+                        const isDeputy = manager.deputies && manager.deputies.some(deputy => deputy.empno === empno && (deputy.status === true || deputy.status === 1));
+                        
+                        if (isManager) return true;
+                        if (isDeputy) {
+                            const depts = manager.dept_code || manager.dept || [];
+                            return depts.includes(dept);
+                        }
+                        return false;
+                    });
+                };
+
+                // Kiểm tra trạng thái 'waiting' sử dụng level 0 (dept_manager)
+                if (item.status === 'waiting') {
+                    return !checkPermission(dataFlow[0]);
+                }
+                // Kiểm tra trạng thái 'review' sử dụng level 1 (ps_manager)
+                if (item.status === 'review') {
+                    return !checkPermission(dataFlow[1]);
+                }
+                
+                return true;
+            },
+            
+            handleAppFlow(appFlow) {
+                this.dataAppFlow = appFlow.map((item, index) => ({
+                    level: "level" + (index + 1),
+                    managers: item.managers.map((x) => {
+                        return {
+                            email: x.email,
+                            empno: x.empno,
+                            name: x.name,
+                            dept: x.dept_code,
+                            high_dept: x.division_code,
+                            deputies: x.deputies,
+                        };
+                    }),
+                }));
+                this.managerPS = this.dataAppFlow.filter((x) => x.level === "level2")[0].managers;
+                this.getData();
+            },
+            async getData() {
+                await this.$axios.post(this.api + 'photoDashboardDataV2', {
+                    role: this.activeUser.app_roles.role,
+                    dept: this.activeUser.dept,
+                    high_dept: this.activeUser.high_dept
+                }).then(res => {
+                    if (res.status === 200) {
+                        let data = res.data;
+                        data.forEach(item => {
+                            if (typeof item.reason === 'string') {
+                                try {
+                                    item.reason = JSON.parse(item.reason);
+                                } catch (e) {
+                                    item.reason = [];
+                                }
+                            }
+                            
+                            if (!Array.isArray(item.reason)) {
+                                item.reason = [];
+                            }
+                            let photosData = JSON.parse(item.photos_data || '[]');
+                            item['count_img'] = photosData.filter(photo => photo.type === 'photo').length;
+                            item['count_video'] = photosData.filter(video => video.type === 'video').length;
+                        });
+                        if (this.activeUser.app_roles.role === 'admin') {
+                            this.items = data;
+                        } else {
+                            let managers = this.dataAppFlow.flatMap(flow => flow.managers);
+                            const isUserInManagers = managers.some(manager => manager.empno === this.activeUser.empno);
+                            if (isUserInManagers) {
+                                this.items = data.filter(item => {
+                                    return managers.some(manager => {
+                                        return manager.dept.some(dept => dept.trim().toLowerCase() === item.dept.trim().toLowerCase());
+                                    });
+                                });
+                            } else {
+                                this.items = data.filter(item => {
+                                    return item.dept.trim().toLowerCase() === this.activeUser.dept.trim().toLowerCase();
+                                });
+                            }
+                        }
+                        this.itemsFilterDept = [...new Set(data.map(item => item.dept.trim()))];
+                        this.snackBar = false;
+                        this.setFilterByRole();
+                    }
+                }).catch(err => {
+                    console.log(err);
+                });
+            },
+            showSnackBar(msg, timeout) {
+                let t = (timeout) ? timeout : 3000;
+                this.snackBar = true;
+                this.snackBarText = msg;
+                setTimeout(() => {
+                    this.snackBar = false;
+                    this.snackBarText = null;
+                }, t);
+            },
+            setFilterByRole() {
+                // role.admin -> review | role.review -> waiting
+                if (this.appRoleComp === 'admin') {
+                    this.filterToggle = 1;
+                } else {
+                    this.filterToggle = 2;
+                }
+            }, 
+            async declineById(){
+                
+            },
+            getApprovers(item) {
+                let dataFlow = item.dataFlow;
+                if (typeof dataFlow === 'string') {
+                    try {
+                        dataFlow = JSON.parse(dataFlow);
+                    } catch (e) {
+                        dataFlow = null;
+                    }
+                }
+                if (!dataFlow || !item.status) return [];
+
+                let lvlCode = '';
+                if (item.status === 'waiting') {
+                    lvlCode = 'dept_manager';
+                } else if (item.status === 'review') {
+                    lvlCode = 'ps_manager';
+                } else {
+                    return [];
+                }
+
+                const flow = dataFlow.find(f => f.lvl_code === lvlCode);
+                if (!flow || !flow.managers) return [];
+
+                let names = [];
+                flow.managers.forEach(manager => {
+                    names.push(manager.name);
+                    if (manager.deputies) {
+                        manager.deputies.filter(d => d.status === true || d.status === 1).forEach(deputy => {
+                            names.push(deputy.name);
+                        });
+                    }
+                });
+                return names;
+            }
+ 
+        },
+        computed: {
+            
+            filterOptions(){
+                return [
+                { label: this.$t("Approve"), value: 0 },
+                { label: `${this.$t("Waiting PS")} (${this.waitingPSComp})`, value: 1 },
+                { label: `${this.$t("Waiting dept")} (${this.waitingBadgeComp})`, value: 2 },
+                { label: this.$t("Decline"), value: 3 },
+                { label: this.$t("All"), value: 4 }
+                ];
+            },
+            headers(){
+                return [{
+                    text: 'ID',
+                    value: 'xid',
+                    sortable: false
+                    
+                },
+                {
+                    text: this.$t('Taken by'),
+                    value: 'username',
+                    sortable: false
+                },
+                {
+                    text: this.$t('From dept'),
+                    value: 'dept',
+                    align: 'center',
+                    sortable: false
+                },
+                {
+                    text: this.$t('Quantity'),
+                    value: 'count_img',
+                    sortable: false
+                },
+                {
+                    text: this.$t('Submited at'),
+                    value: 'created_at',
+                    align: 'center',
+                    sortable: false
+                },
+                {
+                    text: this.$t('Reason'),
+                    value: 'reason',
+                    align: 'center',
+                    sortable: false
+                },
+                {
+                    text: this.$t('Status'),
+                    value: 'status',
+                    align: 'center',
+                    sortable: false
+                }, 
+                {
+                    text: this.$t('Dept approval'),
+                    value: 'dept_logs',
+                    align: 'center',
+                    sortable: false
+                },
+                {
+                    text: this.$t('PS approval'),
+                    value: 'ps_logs',
+                    align: 'center',
+                    sortable: false
+                },
+                {
+                    text: this.$t('Action'),
+                    value: 'pid',
+                    align: 'center',
+                    sortable: false
+                }
+                ]
+            },
+            renderData() {
+                if (this.items) {
+                    let r = this.items;
+                    let stat = ['approve', 'review', 'waiting', 'decline', 'all'];
+                    r.filter(x => {
+                        x.jDeptLogs = JSON.parse(x.dept_logs);
+                        x.jPsLogs = JSON.parse(x.ps_logs);
+                    });
+                    
+                    if (this.filterToggle !== 4) { //ALL
+                        r = r.filter(x => x.status === stat[this.filterToggle]);
+                    }
+                    
+                    return r;
+                } else {
+                    return [];
+                }
+            },
+            
+            filteredData() {
+                const search = this.search.toLowerCase();
+                
+                return this.renderData
+                .filter(item => {
+                    // Nếu có selectedDept thì lọc theo dept tương ứng
+                    if (this.selectedDept) {
+                        return item.dept.toLowerCase() === this.selectedDept.toLowerCase();
+                    }
+                    return true; // Nếu không có selectedDept thì trả về tất cả
+                })
+                .filter(item => {
+                    // Lọc theo từ khóa tìm kiếm
+                    return item.name.toLowerCase().includes(search) ||
+                    item.empno.toLowerCase().includes(search) ||
+                    item.xid.toString().includes(search) ||
+                    item.username.toLowerCase().includes(search) ||
+                    item.dept.toLowerCase().includes(search);
+                });
+            },
+            
+            appRoleComp() {
+                if (this.activeUser) {
+                    return this.activeUser.app_roles.role;
+                } else {
+                    return null;
+                } 
+            },
+            
+            waitingBadgeComp() {
+                if (this.items.length) {
+                    return this.items.filter(x => x.status === 'waiting').length;
+                }
+            },
+            waitingPSComp() {
+                if (this.items.length) {
+                    return this.items.filter(x => x.status === 'review').length;
+                }
+            },
+        },
+        mounted() {
+            this.$nextTick(() => {
+                this.activeUser = this.$session.get('camera');
+                if (this.$session.get('camera')) {
+                    this.getData();
+                    this.showSnackBar('Please wait for data loading....', 20000);
+                } else {
+                    console.log('failed');
+                }
+            });
+        },
+        
+    }
+</script>
+<style>
+    .selected-btn {
+        background-color: orange !important;
+        color: white !important;
+    }
+    .tooltip-text {
+        display: inline-block;
+        max-width: 80px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+    
+    tr.v-data-table__mobile-table-row:nth-child(even) {
+        background-color: #d2ebda;
+    }
+    
+    .v-data-table > .v-data-table__wrapper .v-data-table__mobile-row {
+        height: auto;
+        height: initial;
+        min-height: 30px;
+        padding-bottom: 10px;
+        
+    }
+    tr.v-data-table__mobile-table-row {
+        border: 1px solid #333;
+    }
+    
+    
+    .v-text-field__details {
+        display: none;
+    }
+    
+    .container.container--fluid {
+        padding: 2px;
+    }
+    
+    .v-data-table th, td{
+        white-space: nowrap;
+    }
+    .small-label .v-label {
+        font-size: 12px;
+    }
+</style>
+<i18n>
+    {
+        "en": {
+            "Approve": "Approve",
+            "Approved": "Approved",
+            "Waiting PS": "Waiting PS",
+            "Waiting dept": "Waiting dept",
+            "Decline": "Decline",
+            "All": "All",
+            "Taken by": "Taken by",
+            "From dept": "From dept",
+            "Submited at": "Submited at",
+            "Status": "Status",
+            "Dept approval": "Dept approval",
+            "PS approval": "PS approval",
+            "Action": "Action",
+            "Review": "Review",
+            "Rows per page": "Rows per page",
+            "search": "search",
+            "Quantity": "Quantity",
+            "Filter Dept": "Filter Dept",
+            "Update": "Update",
+            "hi":"Welcome"
+        },
+        "cn": {
+            "Approve": "批准",
+            "Approved": "已批准",
+            "Waiting PS": "等待PS",
+            "Waiting dept": "等待部门",
+            "Decline": "拒绝",
+            "All": "全部",
+            "Taken by": "拍摄者",
+            "From dept": "来自部门",
+            "Submited at": "提交于",
+            "Reason": "原因",
+            "Status": "状态",
+            "Dept approval": "部门批准",
+            "PS approval": "PS批准",
+            "Action": "操作",
+            "Review": "看",
+            "Rows per page": "每页行数",
+            "search": "搜索",
+            "Quantity": "数量",
+            "Filter Dept": "过滤部门",
+            "Update": "更新",
+            "hi":"你好"
+            
+            
+        },
+        "vi": {
+            "Filter Dept": " lọc BP",
+            "Quantity": "Số lượng",
+            "Approve": "Phê duyệt",
+            "Approved": "Đã phê duyệt",
+            "Waiting PS": "Chờ PS",
+            "Waiting dept": "Chờ bộ phận",
+            "Decline": "Từ chối",
+            "All": "Tất cả",
+            "Taken by": "Người chụp",
+            "From dept": "Từ bộ phận",
+            "Submited at": "Đã gửi lúc",
+            "Reason": "Lý do",
+            "Status": "Trạng thái",
+            "Dept approval": "Phê duyệt BP",
+            "PS approval": "Phê duyệt PS",
+            "Action": "Hành động",
+            "Review": "Xem",
+            "Rows per page": "Dòng mỗi trang",
+            "search": "Tìm kiếm",
+            "Update": "Cập nhật",
+            "hi":"Hi"
+        }
+    }
+</i18n>

@@ -446,6 +446,7 @@ export default {
                 if (res.status === 200) {
                     this.postData = res.data;
                     
+                    
                     // kiểm tra user có bằng pid không?
                     if (!(this.postData.dept === this.activeUser.dept ||  this.dataAppFlow && 
                     this.dataAppFlow.some(level => 
