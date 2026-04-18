@@ -233,7 +233,7 @@
         components: {VfaAppFlow},
         data() {
             return {
-                api: 'http://gmo021.cansportsvg.com/api/camera-api/',
+                api: '/api/camera-api/',
                 showTooltip: false,
                 search:"",
                 snackBar: false,

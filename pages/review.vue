@@ -57,8 +57,8 @@
 <template>
     <v-container fluid style="padding: 4px;">
         <auth></auth>
-        <VfaAppFlow v-if="'empno' in activeUser" v-show="false" ref="AppFlow" appCode="camera" :empno="activeUser.empno"
-        :location="activeUser.location" @sendAppFlow="handleAppFlow"></VfaAppFlow>
+        <VfaAppFlow v-if="postData && 'empno' in postData" v-show="false" ref="AppFlow" appCode="camera" :empno="postData.empno"
+        location="vg" @sendAppFlow="handleAppFlow"></VfaAppFlow>
         
         <v-card outlined class="mx-auto">
             <v-card-title style="width: 100%"
@@ -379,15 +379,15 @@ export default {
     components: { VfaAppFlow, auth },
     data() {
         return {
-            storageApi: 'http://gmo021.cansportsvg.com/api/storage/app/',
-            msgApi: 'http://gmo021.cansportsvg.com/api/msg-center/sendOutMsg',
-            api: 'http://gmo021.cansportsvg.com/api/camera-api/',
+            storageApi: '/api/storage/app/',
+            msgApi: '/api/msg-center/sendOutMsg',
+            api: '/api/camera-api/',
             loaded: false,
             snackBar: false,
             snackBarText: null,
             activeUser: {},
             postId: null,
-            postData: null,
+            postData: {},
             photosData: [],
             imgTransition: false,
             preview: {
@@ -621,7 +621,7 @@ export default {
             
         },
         async getMsgDataById(){
-            await this.$axios.post('http://gmo021.cansportsvg.com/api/msg-center/getMsgIdData').then(res => {
+            await this.$axios.post('/api/msg-center/getMsgIdData').then(res => {
                 if (res.status === 200) {
                     console.log("res msg:", res.data);
                     // "msg_id": "CAMERA-APPROVED
@@ -802,7 +802,7 @@ export default {
                             dept_logs: this.logComp,
                         }
                         
-                        let msgToPS = `Dear PS supervisor,<br>There's a batch of ${this.checkedPhotoComp} photo/video need your approval<br>Taken from : ${this.postData.dept} | ${this.postData.name} - ${this.postData.empno}<br>Please login to: http://gmo021.cansportsvg.com/camera/admin for further process.<br> Thanks`;
+                        let msgToPS = `Dear PS supervisor,<br>There's a batch of ${this.checkedPhotoComp} photo/video need your approval<br>Taken from : ${this.postData.dept} | ${this.postData.name} - ${this.postData.empno}<br>Please login to: ${window.location.origin}/camera/admin for further process.<br> Thanks`;
                         
                         await this.$axios.post(this.api + 'reviewApproval', params).then(res => {
                             if (res.status === 200) {
@@ -834,11 +834,11 @@ export default {
                             if (res.status === 200) {
                                 if (res.data) {
                                     this.showSnackBar('Approved successfully. This page will refresh automatically, then you can setup the download time later.', 2500);
-                                    let msg = `Dear ${this.postData.name},<br>Your photo/video(s) submitted on : ${this.postData.created_at} has been approved. <br>Approved status: ${this.checkedPhotoComp} / ${this.renderPhoto.length} <br>Please visit the link to perform the next steps: http://gmo021.cansportsvg.com/camera/admin/download?pid=${this.postData.pid} <br>Thanks & Regard `;
+                                    let msg = `Dear ${this.postData.name},<br>Your photo/video(s) submitted on : ${this.postData.created_at} has been approved. <br>Approved status: ${this.checkedPhotoComp} / ${this.renderPhoto.length} <br>Please visit the link to perform the next steps: ${window.location.origin}/camera/admin/download?pid=${this.postData.pid} <br>Thanks & Regard `;
                                     // console.log("msg", msg);
                                     
                                     
-                                    let msgDept = `Dear Manager,<br>Photo that your department submitted on : ${this.postData.created_at} has been approved. <br>Approved status: ${this.checkedPhotoComp} / ${this.renderPhoto.length}<br>Please visit the link to see the review or take the next steps: http://gmo021.cansportsvg.com/camera/admin/download?pid=${this.postData.pid} <br>Thanks & Best Regards`;
+                                    let msgDept = `Dear Manager,<br>Photo that your department submitted on : ${this.postData.created_at} has been approved. <br>Approved status: ${this.checkedPhotoComp} / ${this.renderPhoto.length}<br>Please visit the link to see the review or take the next steps: ${window.location.origin}/camera/admin/download?pid=${this.postData.pid} <br>Thanks & Best Regards`;
                                     
                                     let targetDept = `VG-EXPAT-${this.postData.dept}`;
                                     this.sendMailToSubmitter(this.postData.email, msg);

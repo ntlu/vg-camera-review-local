@@ -279,12 +279,12 @@ export default {
     components: {VfaAppFlow, auth},
     data() {
         return {
-            // storageApi: 'http://gmo021.cansportsvg.com/api/storage/app/camera-storage/',
-            storageApi: 'http://gmo021.cansportsvg.com/api/storage/app/',
+            // storageApi: '/api/storage/app/camera-storage/',
+            storageApi: '/api/storage/app/',
             
             
-            msgApi: 'http://gmo021.cansportsvg.com/api/msg-center/sendOutMsg',
-            api: 'http://gmo021.cansportsvg.com/api/camera-api/',
+            msgApi: '/api/msg-center/sendOutMsg',
+            api: '/api/camera-api/',
             dialogIframeWm: false,
             iframeUrl: '',
             loaded: false,
@@ -403,7 +403,7 @@ export default {
             let shortUrlVideo = url.split("camera-storage/")[1]; 
             console.log("shortUrlVideo", shortUrlVideo);
             
-            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            this.iframeUrl = `${window.location.origin}/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
             console.log("this.iframeUrl", this.iframeUrl);
             
             this.dialogIframeWm = true;
@@ -413,7 +413,7 @@ export default {
             console.log("folderImg", folderImg);
             
             // Gán URL động vào iframeUrl
-            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            this.iframeUrl = `${window.location.origin}/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
             console.log("this.iframeUrlvg", this.iframeUrl);
             
             this.dialogIframeWm = true;

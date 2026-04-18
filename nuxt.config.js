@@ -2,20 +2,27 @@ import colors from 'vuetify/es5/util/colors'
 
 export default {
   publicRuntimeConfig: {
-    isDev: false,
-    globalUserApi:
-    process.env.GLOBAL_USER_API ||
-    "http://gmo021.cansportsvg.com/api/global-user/",
-    storageUrl:
-    process.env.STORAGE_URL ||
-    "http://gmo021.cansportsvg.com/api/storage/app/",
+    isDev: process.env.NODE_ENV !== 'production',
+    globalUserApi: "/api/global-user/",
+    storageUrl: "/api/storage/app/",
+  },
+  axios: {
+    baseURL: '/',
+    browserBaseURL: '/',
+    proxy: true
+  },
+  proxy: {
+    '/api/': {
+      target: 'http://gmo021.cansportsvg.com/api/',
+      pathRewrite: { '^/api/': '/' },
+      changeOrigin: true
+    }
   },
   // Disable server-side rendering: https://go.nuxtjs.dev/ssr-mode
   ssr: false,
   server: {
     port: 3045, // default: 3000
-    // host: '0.0.0.0' // default: localhost
-    host: 'gmo021.cansportsvg.com' // default: localhost
+    host: '0.0.0.0' // default: localhost
   },
   // Target: https://go.nuxtjs.dev/config-target
   target: 'static',
@@ -23,9 +30,9 @@ export default {
     base: '/camera/admin',
   },
   generate: {
-    dir: 'dist',  
+    dir: 'dist',
   },
- 
+
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
     titleTemplate: '%s - VG photo review',
@@ -64,7 +71,7 @@ export default {
   ],
 
   // Modules: https://go.nuxtjs.dev/config-modules
-  modules: ["@nuxtjs/axios", "nuxt-i18n"],
+  modules: ["@nuxtjs/axios", "@nuxtjs/proxy", "nuxt-i18n"],
   i18n: {
     defaultLocale: "en",
     vueI18nLoader: true,

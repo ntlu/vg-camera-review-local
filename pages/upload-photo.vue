@@ -61,7 +61,7 @@ export default {
     mixins: [auth],
     data() {
         return {
-            api: 'http://gmo021.cansportsvg.com/api/camera-api/',
+            api: '/api/camera-api/',
             snackBar: false,
             snackBarText: null,
             activeUser: {},

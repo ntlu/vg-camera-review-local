@@ -95,7 +95,13 @@
             <small>&copy; {{ new Date().getFullYear() }} Developed by VG - PS team</small>
         </v-footer> -->
     </v-app>
-    <AuthComp ref="authComp" app="camera" @setUser="setUser" />
+    <AuthComp 
+        v-if="!activeUser || !activeUser.empno" 
+        ref="authComp" 
+        app="camera" 
+        :api-url="'/api'"
+        @setUser="setUser" 
+    />
  </div>
 </template>
 
@@ -128,7 +134,7 @@ export default {
         {
           icon: 'mdi-home',
           title: 'go_home',  // i18n key
-          href: 'http://gmo021.cansportsvg.com/',
+          href: '/',
           role: ['user','review','admin']
         }
       ],
@@ -181,7 +187,15 @@ export default {
         return;
       }
       
-      const sessionData = { ...user, app_roles: cameraRole };
+      // Create a lean session object to avoid 4KB storage limits
+      const sessionData = { 
+          username: user.username,
+          dept: user.dept,
+          high_dept: user.high_dept,
+          empno: user.empno,
+          name: user.name,
+          app_roles: cameraRole 
+      };
       
       console.log("Setting user session for camera system. Role:", cameraRole.role);
 
@@ -222,14 +236,29 @@ export default {
       return this.items.filter(x => x.role.includes(role));
     },
     activeUser() {
-      return this.activeUser_data || this.$session.get('camera') || {};
+      try {
+        return this.activeUser_data || this.$session.get('camera') || {};
+      } catch (e) {
+        console.error("Corrupted session detected in activeUser, clearing...", e);
+        if (process.client) {
+            localStorage.removeItem('vue-session-key');
+        }
+        return {};
+      }
     }
   },
   mounted() {
-    if (this.$session.has('camera')) {
-      this.activeUser_data = this.$session.get('camera');
-      // Emit event so that pages can receive it on refresh/mount
-      this.$nuxt.$emit('setUser', this.activeUser_data);
+    try {
+        if (this.$session.has('camera')) {
+          this.activeUser_data = this.$session.get('camera');
+          // Emit event so that pages can receive it on refresh/mount
+          this.$nuxt.$emit('setUser', this.activeUser_data);
+        }
+    } catch (e) {
+        console.error("Corrupted session detected on mount, clearing...", e);
+        if (process.client) {
+            localStorage.removeItem('vue-session-key');
+        }
     }
     // đảm bảo hiển thị giao diện ngay lần đầu
     this.loaded = true;
