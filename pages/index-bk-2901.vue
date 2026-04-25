@@ -228,7 +228,7 @@
 
 <script>
     
-    import VfaAppFlow from "../../../@global-component/vfa-updated2"; //vfa-app-flow
+    import VfaAppFlow from "../../@global-component/vfa-updated2"; //vfa-app-flow
     export default {
         components: {VfaAppFlow},
         data() {

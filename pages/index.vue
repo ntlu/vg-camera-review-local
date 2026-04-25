@@ -13,19 +13,22 @@
                     <div class="text-uppercase font-weight-light d-flex justify-space-between">
                         <!-- Chuyển đổi giữa v-btn-toggle và v-select dựa trên kích thước màn hình -->
                         <v-btn-toggle dense v-model="filterToggle" style="color: white" class="d-flex flex-wrap" v-if="$vuetify.breakpoint.mdAndUp">
-                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 0 ? false : true" color="success">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 0 ? false : true" color="pink">
+                                {{ $t("TO DO") }} <span class="orange--text">( {{ todoCountComp }} )</span>
+                            </v-btn>
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 1 ? false : true" color="success">
                                 {{ $t("Approve") }}
                             </v-btn>
-                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 1 ? false : true" color="orange">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 2 ? false : true" color="orange">
                                 {{ $t("Waiting PS")}} <span class="error--text">( {{ waitingPSComp }} )</span>
                             </v-btn>
-                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 2 ? false : true" color="blue" :class="(waitingBadgeComp)?'pl-5':''">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 3 ? false : true" color="blue" :class="(waitingBadgeComp)?'pl-5':''">
                                 {{ $t('Waiting dept') }} <span class="error--text">( {{ waitingBadgeComp }} )</span>
                             </v-btn>
-                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 3 ? false : true" color="error">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 4 ? false : true" color="error">
                                 {{ $t('Decline') }}
                             </v-btn>
-                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 4 ? false : true" color="primary">
+                            <v-btn style="border-color: rgb(0 0 0 / 18%) !important;" :outlined="filterToggle === 5 ? false : true" color="primary">
                                 {{ $t('All') }}
                             </v-btn>
                         </v-btn-toggle>
@@ -132,6 +135,18 @@
                     <template v-slot:[`item.username`]="{ item }">
                         <span class="text-uppercase">{{ item.empno }} - {{ item.name }}</span>
                     </template>
+                    <template v-slot:[`item.jDeptLogs`]="{ item }">
+                        <div v-if="item.jDeptLogs" style="font-size: 13px;">
+                            <div>{{ item.jDeptLogs.who }} - {{ item.jDeptLogs.name }}</div>
+                            <div class="caption">{{ item.jDeptLogs.when }}</div>
+                        </div>
+                    </template>
+                    <template v-slot:[`item.jPsLogs`]="{ item }">
+                        <div v-if="item.jPsLogs" style="font-size: 13px;">
+                            <div>{{ item.jPsLogs.who }} - {{ item.jPsLogs.name }}</div>
+                            <div class="caption">{{ item.jPsLogs.when }}</div>
+                        </div>
+                    </template>
                     <template v-slot:[`item.status`]="{ item }">
                         <v-tooltip bottom color="black" v-if="getApprovers(item).length > 0">
                             <template v-slot:activator="{ on, attrs }">
@@ -155,48 +170,6 @@
                         </v-chip>
                     </template>
                     
-                    <template v-slot:[`item.dept_logs`]="{ item }">
-                        <small v-if="item.jDeptLogs" class="text-capitalize">
-                            {{ item.jDeptLogs.who }} {{ item.jDeptLogs.name ? '- ' + item.jDeptLogs.name : '' }} <br> {{ item.jDeptLogs.when }}
-                            <br v-if="item.jDeptLogs.reason" />
-                            <v-tooltip bottom color="black">
-                                <template v-slot:activator="{ on, attrs }">
-                                    <span
-                                    v-bind="attrs"
-                                    v-on="on"
-                                    class="red--text tooltip-text"
-                                    >
-                                    {{ item.jDeptLogs.reason }}
-                                </span>
-                            </template>
-                            <span>
-                                {{ item.jDeptLogs.reason }}
-                            </span>
-                        </v-tooltip>
-                    </small> 
-                </template>
-                
-                <template v-slot:[`item.ps_logs`]="{ item }">
-                    <small v-if="item.jPsLogs" class="text-capitalize">
-                        <!-- {{ item.jPsLogs.who }} <br>{{ item.jPsLogs.when }} -->
-                        {{ item.jPsLogs.who }} {{ item.jPsLogs.name ? '- ' + item.jPsLogs.name : '' }} <br> {{ item.jPsLogs.when }}
-                        <br v-if="item.jPsLogs.reason" />
-                        <v-tooltip bottom color="black">
-                            <template v-slot:activator="{ on, attrs }">
-                                <span
-                                v-bind="attrs"
-                                v-on="on"
-                                class="red--text tooltip-text"
-                                >
-                                {{ item.jPsLogs.reason }}
-                            </span>
-                        </template>
-                        <span>
-                            {{ item.jPsLogs.reason }}
-                        </span>
-                    </v-tooltip>
-                </small> 
-            </template>
             
             <!-- :disabled="isReviewButtonDisabled(item)"  -->
             <template v-slot:[`item.pid`]="{ item }">
@@ -223,9 +196,7 @@
 
 <script>
     
-    import VfaAppFlow from "../../../@global-component/vfa-updated2"; //vfa-app-flow
     export default {
-        components: {VfaAppFlow},
         data() {
             return {
                 api: '/api/camera-api/',
@@ -346,12 +317,12 @@
                     return;
                 }
                 const role = user.app_roles.role;
-                console.log("--- getData calling --- ");
-                console.log("Target Role:", role);
-                console.log("Target User ID:", user.empno);
-                console.log("Target Dept:", user.dept);
+                // console.log("--- getData calling --- ");
+                // console.log("Target Role:", role);
+                // console.log("Target User ID:", user.empno);
+                // console.log("Target Dept:", user.dept);
 
-                await this.$axios.post(this.api + 'photoDashboardDataV2', {
+                await this.$axios.post(this.api + 'photoDashboardData', {
                     role: role,
                     dept: user.dept,
                     high_dept: user.high_dept
@@ -371,9 +342,7 @@
                             if (!Array.isArray(item.reason)) {
                                 item.reason = [];
                             }
-                            let photosData = JSON.parse(item.photos_data || '[]');
-                            item['count_img'] = photosData.filter(photo => photo.type === 'photo').length;
-                            item['count_video'] = photosData.filter(video => video.type === 'video').length;
+                            // Dữ liệu count_img và count_video hiện đã được trả về trực tiếp từ server
                         });
                         
                         if (role === 'admin') {
@@ -422,16 +391,18 @@
                     (m.deputies && m.deputies.some(d => d.empno === user.empno && (d.status === true || d.status === 1)))
                 );
 
-                if (isPSManager) {
-                    this.filterToggle = 1; // Waiting PS
+                if (this.todoCountComp > 0) {
+                    this.filterToggle = 0; // TO DO
+                } else if (isPSManager) {
+                    this.filterToggle = 2; // Waiting PS
                 } else {
-                    this.filterToggle = 2; // Waiting Dept
+                    this.filterToggle = 3; // Waiting Dept
                 }
 
                 // 2. Chuyển sang "All" nếu filteredData không có dữ liệu cho filter vừa chọn
                 this.$nextTick(() => {
                     if (this.filteredData && this.filteredData.length === 0) {
-                        this.filterToggle = 4; // All
+                        this.filterToggle = 5; // All
                     }
                 });
             },
@@ -478,11 +449,12 @@
             
             filterOptions(){
                 return [
-                { label: this.$t("Approve"), value: 0 },
-                { label: `${this.$t("Waiting PS")} (${this.waitingPSComp})`, value: 1 },
-                { label: `${this.$t("Waiting dept")} (${this.waitingBadgeComp})`, value: 2 },
-                { label: this.$t("Decline"), value: 3 },
-                { label: this.$t("All"), value: 4 }
+                { label: `${this.$t("TO DO")} (${this.todoCountComp})`, value: 0 },
+                { label: this.$t("Approve"), value: 1 },
+                { label: `${this.$t("Waiting PS")} (${this.waitingPSComp})`, value: 2 },
+                { label: `${this.$t("Waiting dept")} (${this.waitingBadgeComp})`, value: 3 },
+                { label: this.$t("Decline"), value: 4 },
+                { label: this.$t("All"), value: 5 }
                 ];
             },
             headers(){
@@ -515,26 +487,26 @@
                     sortable: false
                 },
                 {
+                    text: this.$t('Status'),
+                    value: 'status',
+                    align: 'center',
+                    sortable: false
+                },
+                {
                     text: this.$t('Reason'),
                     value: 'reason',
                     align: 'center',
                     sortable: false
                 },
                 {
-                    text: this.$t('Status'),
-                    value: 'status',
-                    align: 'center',
-                    sortable: false
-                }, 
-                {
-                    text: this.$t('Dept approval'),
-                    value: 'dept_logs',
+                    text: this.$t("Dept approval"),
+                    value: 'jDeptLogs',
                     align: 'center',
                     sortable: false
                 },
                 {
-                    text: this.$t('PS approval'),
-                    value: 'ps_logs',
+                    text: this.$t("PS approval"),
+                    value: 'jPsLogs',
                     align: 'center',
                     sortable: false
                 },
@@ -549,17 +521,26 @@
             renderData() {
                 if (this.items) {
                     let r = this.items;
-                    let stat = ['approve', 'review', 'waiting', 'decline', 'all'];
-                    r.filter(x => {
-                        x.jDeptLogs = JSON.parse(x.dept_logs);
-                        x.jPsLogs = JSON.parse(x.ps_logs);
+                    let stat = ['todo', 'approve', 'review', 'waiting', 'decline', 'all'];
+
+                    r.forEach(x => {
+                        if (x.dept_logs && typeof x.dept_logs === 'string') {
+                            try { x.jDeptLogs = JSON.parse(x.dept_logs); } catch (e) { x.jDeptLogs = null; }
+                        } else { x.jDeptLogs = x.dept_logs; }
+                        
+                        if (x.ps_logs && typeof x.ps_logs === 'string') {
+                            try { x.jPsLogs = JSON.parse(x.ps_logs); } catch (e) { x.jPsLogs = null; }
+                        } else { x.jPsLogs = x.ps_logs; }
                     });
                     
-                    if (this.filterToggle !== 4) { //ALL
-                        r = r.filter(x => x.status === stat[this.filterToggle]);
+                    const s = stat[this.filterToggle];
+                    if (s === 'all') {
+                        return r;
+                    } else if (s === 'todo') {
+                        return this.todoItems;
+                    } else {
+                        return r.filter(x => x.status === s);
                     }
-                    
-                    return r;
                 } else {
                     return [];
                 }
@@ -604,12 +585,48 @@
                     return this.items.filter(x => x.status === 'review').length;
                 }
             },
+            todoItems() {
+                if (!this.items || !this.activeUser) return [];
+                return this.items.filter(item => {
+                    if (item.status !== 'waiting') return false;
+                    
+                    let dataFlow = item.dataFlow;
+                    if (typeof dataFlow === 'string') {
+                        try {
+                            dataFlow = JSON.parse(dataFlow);
+                        } catch (e) {
+                            dataFlow = null;
+                        }
+                    }
+                    if (!Array.isArray(dataFlow) || dataFlow.length === 0) return false;
+
+                    const empno = this.activeUser.empno;
+                    const dept = item.dept;
+                    const level = dataFlow.find(d => d.lvl_code === 'dept_manager');
+
+                    if (!level || !level.managers || !empno) return false;
+                    return level.managers.some(manager => {
+                        const isManager = manager.empno === empno;
+                        const isDeputy = manager.deputies && manager.deputies.some(deputy => deputy.empno === empno && (deputy.status === true || deputy.status === 1));
+                        
+                        if (isManager) return true;
+                        if (isDeputy) {
+                            const depts = manager.dept_code || manager.dept || [];
+                            return depts.includes(dept);
+                        }
+                        return false;
+                    });
+                });
+            },
+            todoCountComp() {
+                return this.todoItems.length;
+            },
         },
         watch: {
             activeUser: {
                 handler(val) {
                     if (val && val.empno && val.app_roles && val.app_roles.role) {
-                        console.log("activeUser watch trigger. New role:", val.app_roles.role);
+                        // console.log("activeUser watch trigger. New role:", val.app_roles.role);
                         this.getData(val);
                     }
                 },
@@ -632,10 +649,9 @@
                 const user = this.$session.get('camera');
                 if (user) {
                     let appRole = this.extractCameraRole(user);
-                    console.log("activeUser found in session (mounted):", user.empno, "Role:", appRole?.role);
+                    // console.log("activeUser found in session (mounted):", user.empno, "Role:", appRole?.role);
                     this.activeUser = { ...user, app_roles: appRole };
-                    console.log("activeUser (mounted):", this.activeUser);
-                    this.getData(this.activeUser);
+                    // console.log("activeUser (mounted):", this.activeUser);
                 } else {
                     console.log("Index page mounted, waiting for setUser event...");
                 }
@@ -691,6 +707,7 @@
 <i18n>
     {
         "en": {
+            "TO DO": "TO DO",
             "Approve": "Approve",
             "Approved": "Approved",
             "Waiting PS": "Waiting PS",
@@ -713,6 +730,7 @@
             "hi":"Welcome"
         },
         "cn": {
+            "TO DO": "待办",
             "Approve": "批准",
             "Approved": "已批准",
             "Waiting PS": "等待PS",
@@ -738,6 +756,7 @@
             
         },
         "vi": {
+            "TO DO": "CẦN LÀM",
             "Filter Dept": " lọc BP",
             "Quantity": "Số lượng",
             "Approve": "Phê duyệt",

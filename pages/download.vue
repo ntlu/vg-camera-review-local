@@ -272,7 +272,7 @@
 
 <script>
 import auth from '~/components/auth';
-import VfaAppFlow from "../../../@global-component/vfa-updated"; //vfa-app-flow
+import VfaAppFlow from "../../@global-component/vfa-updated"; //vfa-app-flow
 export default {
     layout: 'defaultD',
     name: 'download',

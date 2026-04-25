@@ -162,7 +162,7 @@
                     textShadow: '0 5px 9px black',
                     textAlign: 'center',
                 }">
-                {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+                VG - {{ activeUser.dept }} -
                 {{ activeUser.empno }} - {{ activeUser.name }}
             </span>
         </div>
@@ -192,7 +192,7 @@
             textShadow: '0 5px 9px black',
             textAlign: 'center',
         }">
-        {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+        VG - {{ activeUser.dept }} -
         {{ activeUser.empno }} - {{ activeUser.name }}
     </span>
 </div>
@@ -252,7 +252,7 @@
             textShadow: '0 5px 9px black',
             textAlign: 'center',
         }">
-        {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+        VG - {{ activeUser.dept }} -
         {{ activeUser.empno }} - {{ activeUser.name }}
     </span>
     <v-icon class="map_icon" @click.stop="showMap(media.pos)"
@@ -283,7 +283,7 @@
         textShadow: '0 5px 9px black',
         textAlign: 'center',
     }">
-    {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+    VG - {{ activeUser.dept }} -
     {{ activeUser.empno }} - {{ activeUser.name }}
 </span>
 </div>
@@ -312,7 +312,7 @@
             textShadow: '0 5px 9px black',
             textAlign: 'center',
         }">
-        {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+        VG - {{ activeUser.dept }} -
         {{ activeUser.empno }} - {{ activeUser.name }}
     </span>
 </div>
@@ -340,7 +340,7 @@
     textShadow: '0 5px 9px black',
     textAlign: 'center',
 }">
-{{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+VG - {{ activeUser.dept }} -
 {{ activeUser.empno }} - {{ activeUser.name }}
 </span>
 </div>
@@ -372,7 +372,7 @@ style="position: fixed; bottom: 35px; right: 200px; z-index: 999;">
 <script>
 import Masonry from 'masonry-layout';
 import auth from '~/components/auth';
-import VfaAppFlow from "../../../@global-component/vfa-updated2"; //vfa-app-flow
+import VfaAppFlow from "../../@global-component/vfa-updated2"; //vfa-app-flow
 export default {
     layout: 'default',
     name: 'review',
@@ -435,8 +435,14 @@ export default {
             this.progressVideo = (video.currentTime / this.duration) * 100;
         },
         setDuration() {
-            // Đặt thời lượng video bằng giá trị trong dữ liệu time_video
-            this.duration = this.preview.time_video || 0;
+            // Ưu tiên lấy thời lượng thực tế từ trình phát video
+            const video = this.$refs.videoPlayer;
+            if (video && !isNaN(video.duration) && video.duration > 0) {
+                this.duration = video.duration;
+            } else {
+                // Fallback về dữ liệu time_video nếu trình phát chưa sẵn sàng hoặc không lấy được
+                this.duration = this.preview.time_video || 0;
+            }
         },
         formatTime(time) {
             const minutes = Math.floor(time / 60) || 0;
@@ -623,7 +629,7 @@ export default {
         async getMsgDataById(){
             await this.$axios.post('/api/msg-center/getMsgIdData').then(res => {
                 if (res.status === 200) {
-                    console.log("res msg:", res.data);
+                    // console.log("res msg:", res.data);
                     // "msg_id": "CAMERA-APPROVED
                     this.msgChannelOfSubmitter = "CAMERA-APPROVED-" + this.postData.empno;
                     this.listMsgChannelSyno = res.data.filter(x => x.msg_id.includes("CAMERA-APPROVED"));

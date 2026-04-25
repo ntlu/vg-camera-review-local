@@ -106,7 +106,7 @@
 </template>
 
 <script>
-import AuthComp from "../../../@global-component/auth-comp";
+import AuthComp from "../../@global-component/auth-comp";
 export default {
   components: { AuthComp },
   data() {
