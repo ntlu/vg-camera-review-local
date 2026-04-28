@@ -44,7 +44,7 @@
 <template>
     <v-container fluid>
         <auth></auth>
-        <VfaAppFlow v-show="false" ref="AppFlow" appCode="camera"  @sendAppFlow="handleAppFlow"></VfaAppFlow>
+        <!-- <VfaAppFlow v-show="false" ref="AppFlow" appCode="camera"  @sendAppFlow="handleAppFlow"></VfaAppFlow> -->
         <v-card outlined class="mx-auto">
             <v-card-title class="d-flex justify-space-between" :class="{ fixedHeader: !overlay && !dialogIframeWm }">
                 <div>
@@ -97,7 +97,7 @@
                                 textAlign: 'center',
                             }"
                             >
-                            {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+                            {{ activeUser.dept }} -
                             {{ activeUser.empno }} - {{ activeUser.name }}
                         </span>
                     </div>
@@ -121,7 +121,7 @@
                                 textAlign: 'center',
                             }"
                             >
-                            {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+                            {{ activeUser.dept }} -
                             {{ activeUser.empno }} - {{ activeUser.name }}
                         </span>
                         <v-progress-linear :value="progressVideo" @click="seekVideoOnClick" step="0.1" height="10" color="blue" style="position: absolute; bottom: 0; left: 5%; right: 0; z-index: 10; max-width: 90%;"></v-progress-linear>
@@ -195,7 +195,7 @@
                     textAlign: 'center',
                 }"
                 >
-                {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+                {{ activeUser.dept }} -
                 {{ activeUser.empno }} - {{ activeUser.name }}
             </span>
             
@@ -225,7 +225,7 @@
         textAlign: 'center',
     }"
     >
-    {{ activeUser.location.toUpperCase() }} - {{ activeUser.dept }} -
+    {{ activeUser.dept }} -
     {{ activeUser.empno }} - {{ activeUser.name }}
 </span>
 </div>
@@ -272,11 +272,11 @@
 
 <script>
 import auth from '~/components/auth';
-import VfaAppFlow from "../../@global-component/vfa-updated"; //vfa-app-flow
+// import VfaAppFlow from "../../@global-component/vfa-updated"; //vfa-app-flow
 export default {
     layout: 'defaultD',
     name: 'download',
-    components: {VfaAppFlow, auth},
+    components: {auth},
     data() {
         return {
             // storageApi: '/api/storage/app/camera-storage/',
@@ -403,40 +403,43 @@ export default {
             let shortUrlVideo = url.split("camera-storage/")[1]; 
             console.log("shortUrlVideo", shortUrlVideo);
             
-            this.iframeUrl = `${window.location.origin}/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            // this.iframeUrl = `${window.location.protocol}//${window.location.hostname}/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+             this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${shortUrlVideo}&type=video&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=vg`;
             console.log("this.iframeUrl", this.iframeUrl);
             
             this.dialogIframeWm = true;
         },
         openDialogIframeWm() { 
+            if (!this.postData) return;
             let folderImg = this.postData.ori_folder;
             console.log("folderImg", folderImg);
             
             // Gán URL động vào iframeUrl
-            this.iframeUrl = `${window.location.origin}/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            //this.iframeUrl = `${window.location.protocol}//${window.location.hostname}/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=${this.activeUser.location}`;
+            this.iframeUrl = `http://gmo021.cansportsvg.com/ps/wm/dashboard-camera-vg?folder=${folderImg}&type=photo&name=${this.activeUser.name}&empno=${this.activeUser.empno}&highDept=${this.activeUser.high_dept}&dept=${this.activeUser.dept}&location=vg`;
             console.log("this.iframeUrlvg", this.iframeUrl);
             
             this.dialogIframeWm = true;
         },
         
-        handleAppFlow(appFlow) {
-            this.dataAppFlow = appFlow.map((item, index) => ({
-                level: "level" + (index + 1),
-                managers: item.managers.map((x) => {
-                    return {
-                        email: x.email,
-                        empno: x.empno,
-                        name: x.name,
-                        dept: x.dept_code,
-                    };
-                }),
-            }));
-            this.listMailPs = this.dataAppFlow
-            .filter(item => item.level === "level2")
-            .flatMap(item => item.managers.map(manager => manager.email));
-            this.getDataById();
+        // handleAppFlow(appFlow) {
+        //     this.dataAppFlow = appFlow.map((item, index) => ({
+        //         level: "level" + (index + 1),
+        //         managers: item.managers.map((x) => {
+        //             return {
+        //                 email: x.email,
+        //                 empno: x.empno,
+        //                 name: x.name,
+        //                 dept: x.dept_code,
+        //             };
+        //         }),
+        //     }));
+        //     this.listMailPs = this.dataAppFlow
+        //     .filter(item => item.level === "level2")
+        //     .flatMap(item => item.managers.map(manager => manager.email));
+        //     this.getDataById();
             
-        },
+        // },
         async getDataById() {
             let params = {
                 pid: this.postId,
@@ -448,7 +451,7 @@ export default {
                     
                     
                     // kiểm tra user có bằng pid không?
-                    if (!(this.postData.dept === this.activeUser.dept ||  this.dataAppFlow && 
+                    if (!this.postData || !(this.postData.dept === this.activeUser.dept ||  this.dataAppFlow && 
                     this.dataAppFlow.some(level => 
                     level.managers.some(manager => 
                     manager.dept.includes(this.postData.dept) && 
@@ -463,9 +466,10 @@ export default {
                         }
                         return;
                     }
-                    let filteredPhotos = JSON.parse(this.postData.photos_data).filter(photo => photo.selected === true);
-                    
-                    this.$set(this, 'photosData', filteredPhotos);
+                        if (this.postData && this.postData.photos_data) {
+                            let filteredPhotos = JSON.parse(this.postData.photos_data).filter(photo => photo.selected === true);
+                            this.$set(this, 'photosData', filteredPhotos);
+                        }
                     this.snackBar = false;
                     this.loaded = true;
                 }
@@ -654,11 +658,11 @@ export default {
             }
         },
         previewPhotoComp() {
-            if (this.renderPhoto.length) {
+            if (this.renderPhoto && this.renderPhoto.length > 0 && this.preview.index !== null) {
                 if (this.preview.type === 'photo') {
-                    return this.renderPhoto[this.preview.index].newUrl;
+                    return this.renderPhoto[this.preview.index] ? this.renderPhoto[this.preview.index].newUrl : null;
                 } else if (this.preview.type === 'video') {
-                    return this.renderPhoto[this.preview.index].newUrl;
+                    return this.renderPhoto[this.preview.index] ? this.renderPhoto[this.preview.index].newUrl : null;
                 }
             } else {
                 return null;
@@ -670,7 +674,7 @@ export default {
         },
         logComp() {
             return {
-                who: this.activeUser.username,
+                who: this.activeUser ? this.activeUser.username : '',
                 when: this.getFullDate(),
                 reason: this.declineReason,
             }
@@ -691,7 +695,7 @@ export default {
         this.activeUser = this.$session.get('camera');
         if (this.$route.query.pid) {
             this.postId = this.$route.query.pid;
-            // this.getDataById();
+            this.getDataById();
             this.showSnackBar('Please wait for photo loading....', 20000);
         }
         let t = this;

@@ -143,11 +143,11 @@
 <v-divider></v-divider>
 <v-container fluid style="background-color: #c5c5c5">
     <v-overlay :value="overlay" opacity="1" color="white">
+        <v-btn class="mb-3" v-if="preview.type === 'photo'" color="error" @click="closeOverlay()">
+            {{ $t("Close") }}
+        </v-btn> </br>
         <v-row class="rowOverlay">
             <v-col class="align-center text-center pt-0">
-                <v-btn class="mb-3" v-if="preview.type === 'photo'" color="error" @click="closeOverlay()">
-                    {{ $t("Close") }}
-                </v-btn> </br>
                 <div v-if="preview.type === 'photo'" @contextmenu.prevent id="customPreviewHolder"
                 :style="{ backgroundImage: `url(${previewPhotoComp})`, transform: `rotate(${preview.deg}deg)` }">
                 <span v-for="(topValue, idx) in [15, 50, 85]" :key="idx" :style="{
@@ -563,27 +563,6 @@ export default {
             
             return true;
         },
-        isSendDataToSyno__(postData) {
-            if (postData) {
-                // Kiểm tra quyền ở cấp độ Product Security Supervisor
-                if ( this.msgChannelOfSubmitter.includes(this.listMsgChannelSyno.msg_id) && this.dataAppFlow && this.dataAppFlow[1] && Array.isArray(this.dataAppFlow[1].managers)) {
-                    const managersPs = this.dataAppFlow[1].managers;
-                    
-                    // Kiểm tra nếu user là manager hoặc là deputy có status = true
-                    const isEmpInPsManagers = managersPs.some(manager =>
-                    manager.empno === this.activeUser.empno ||
-                    manager.deputies?.some(deputy => deputy.empno === this.activeUser.empno && deputy.status === true)
-                    );
-                    
-                    if (postData.status === 'approve' && isEmpInPsManagers) {
-                        return false;
-                    }
-                }
-            }
-            
-            return true;
-        },
-        
         
         isEmpInLevel2Flow(empno, appFlowLevel) {
             if (!appFlowLevel || !appFlowLevel.managers) {
@@ -836,7 +815,7 @@ export default {
                         if (this.postData.process_type === 'pc') {
                             this.showSnackBar('Please be patient for high resolution photos processing !!!', 2500);
                         }
-                        await this.$axios.post(this.api + 'adminApproval', params).then(async res => {
+                        await this.$axios.post(this.api + 'adminApprovalV2', params).then(async res => {
                             if (res.status === 200) {
                                 if (res.data) {
                                     this.showSnackBar('Approved successfully. This page will refresh automatically, then you can setup the download time later.', 2500);

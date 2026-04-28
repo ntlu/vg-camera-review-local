@@ -39,7 +39,7 @@
             <v-app-bar-nav-icon @click.stop="drawer = !drawer" />
             <v-toolbar-title v-if="$vuetify.breakpoint.mdAndUp" style="color: white; font-weight: 500">
                 {{ $t('appname') }} 
-                <v-chip class="ml-3" small color="white" text-color="black">V.1.2.0</v-chip>
+                <v-chip class="ml-3" small color="white" text-color="black">V.1.2.1</v-chip>
             </v-toolbar-title>
             
             <div v-if="$vuetify.breakpoint.xsOnly">

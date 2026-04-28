@@ -291,20 +291,28 @@
                         
                         if (isManager) return true;
                         if (isDeputy) {
+                            // Đối với ps_manager (Chủ quản ANSP), deputy thường có quyền toàn cục hoặc theo đúng danh sách được giao trong dataFlow
+                            if (level.lvl_code === 'ps_manager') return true;
+
                             const depts = manager.dept_code || manager.dept || [];
-                            return depts.includes(dept);
+                            // Nếu không giới hạn bộ phận hoặc bộ phận của item nằm trong danh sách được phép
+                            return depts.length === 0 || depts.includes(dept);
                         }
                         return false;
                     });
                 };
 
-                // Kiểm tra trạng thái 'waiting' sử dụng level 0 (dept_manager)
+                // Xác định lvl_code cần kiểm tra dựa trên trạng thái hiện tại của item
+                let targetLvlCode = '';
                 if (item.status === 'waiting') {
-                    return !checkPermission(dataFlow[0]);
+                    targetLvlCode = 'dept_manager';
+                } else if (item.status === 'review') {
+                    targetLvlCode = 'ps_manager';
                 }
-                // Kiểm tra trạng thái 'review' sử dụng level 1 (ps_manager)
-                if (item.status === 'review') {
-                    return !checkPermission(dataFlow[1]);
+
+                if (targetLvlCode) {
+                    const level = dataFlow.find(d => d.lvl_code === targetLvlCode);
+                    return !checkPermission(level);
                 }
                 
                 return true;
@@ -382,6 +390,8 @@
                 }, t);
             },
             setFilterByCondition(targetUser = null) {
+                console.log("targetUser:", targetUser);
+                
                 const user = targetUser || this.activeUser;
                 if (!user || !user.empno) return;
                 
@@ -588,7 +598,8 @@
             todoItems() {
                 if (!this.items || !this.activeUser) return [];
                 return this.items.filter(item => {
-                    if (item.status !== 'waiting') return false;
+                    // Chấp nhận cả trạng thái 'waiting' (chờ BP) và 'review' (chờ PS)
+                    if (item.status !== 'waiting' && item.status !== 'review') return false;
                     
                     let dataFlow = item.dataFlow;
                     if (typeof dataFlow === 'string') {
@@ -602,7 +613,16 @@
 
                     const empno = this.activeUser.empno;
                     const dept = item.dept;
-                    const level = dataFlow.find(d => d.lvl_code === 'dept_manager');
+                    
+                    // Chọn lvl_code mục tiêu dựa trên status
+                    let targetLvlCode = '';
+                    if (item.status === 'waiting') {
+                        targetLvlCode = 'dept_manager';
+                    } else if (item.status === 'review') {
+                        targetLvlCode = 'ps_manager';
+                    }
+
+                    const level = dataFlow.find(d => d.lvl_code === targetLvlCode);
 
                     if (!level || !level.managers || !empno) return false;
                     return level.managers.some(manager => {
@@ -611,8 +631,12 @@
                         
                         if (isManager) return true;
                         if (isDeputy) {
+                            // Đối với ps_manager, deputy có quyền xem/phê duyệt tương tự manager
+                            if (targetLvlCode === 'ps_manager') return true;
+
                             const depts = manager.dept_code || manager.dept || [];
-                            return depts.includes(dept);
+                            // Nếu không giới hạn bộ phận hoặc bộ phận của item nằm trong danh sách được phép
+                            return depts.length === 0 || depts.includes(dept);
                         }
                         return false;
                     });

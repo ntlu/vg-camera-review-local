@@ -1592,6 +1592,47 @@ class cameraCtrl extends Controller
 
         return collect(["bcrypt_id" => $bcrypt_id, "valid_until" => $validUntil])->toJson();
     }
+
+         public function adminApprovalV2(Request $req)
+    {
+        $validUntil = Carbon::now()->addDay()->format('Y-m-d H:i:s');
+        $folderName = gmdate('Y-m-d-his', time());
+        
+        // Sử dụng storage_path để đảm bảo đường dẫn vật lý chính xác trên server
+        $relativeOutputFolder = 'camera-storage/' . $folderName;
+        $absoluteOutputFolder = storage_path('app/' . $relativeOutputFolder);
+        
+        $bcrypt_id = Str::random(20);
+        
+        // Tạo thư mục nếu chưa tồn tại
+        if (!is_dir($absoluteOutputFolder)) {
+            mkdir($absoluteOutputFolder, 0775, true);
+        }
+
+        foreach ($req->photos as $k => $v) {
+            // Tự động nhận diện và làm sạch đường dẫn từ Client gửi lên
+            // Loại bỏ các tiền tố URL hoặc đường dẫn ảo để lấy đường dẫn tương đối trong storage/app
+            $cleanPath = str_replace(['/api/storage/app/', 'storage/app/'], '', $v);
+            
+            // Tìm đường dẫn vật lý thực tế trên server
+            $sourcePath = storage_path('app/' . $cleanPath);
+
+            if (file_exists($sourcePath)) {
+                copy($sourcePath, $absoluteOutputFolder . '/' . basename($v));
+            }
+        }
+
+        photoMdl::find($req->id)->update([
+            'status' => $req->status,
+            'ps_data' => json_encode($req->ps_data),
+            'ps_logs' => json_encode($req->ps_logs),
+            'bcrypt_id' => $bcrypt_id,
+            'ori_folder' => $folderName,
+            'valid_until' => $validUntil,
+        ]);
+
+        return collect(["bcrypt_id" => $bcrypt_id, "valid_until" => $validUntil])->toJson();
+    }
     public function watermark($fullUrl, $imgName, $outputFolder, $textColor, $text, $quality, $mode, $wmMode)
     {
         $save_watermark_photo_address = $outputFolder . '/' . $imgName . '.jpg';
