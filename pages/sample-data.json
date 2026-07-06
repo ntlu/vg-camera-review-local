@@ -1,25 +1,4991 @@
 {
-    "eid": 437,
-    "pid": 3876,
-    "xid": 3876,
-    "emp_id": 437,
-    "process_type": "phone",
-    "wm_mode": "normal",
-    "photos_data": "[{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-0.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-0.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-2.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-2.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-3.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-3.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-4.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-4.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-5.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-5.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-6.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-6.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-7.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-7.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-8.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-8.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-9.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-9.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-10.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-10.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-11.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-11.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-13.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-13.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-14.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-14.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-15.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-15.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-16.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-16.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-17.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-17.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-18.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-18.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-19.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-19.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-20.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-20.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-21.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-21.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-22.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-22.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-23.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-23.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-24.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-24.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-25.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-25.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-26.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-26.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-27.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-27.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-29.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-29.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-30.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-30.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-31.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-31.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-32.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-32.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-33.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-33.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-34.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-34.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-35.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-35.jpg\",\"selected\":false,\"deg\":0}]",
-    "dept_data": "[{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"selected\":true,\"deg\":0}]",
-    "ps_data": "[{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-0.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-0.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-1.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-2.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-2.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-3.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-3.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-4.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-4.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-5.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-5.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-6.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-6.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-7.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-7.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-8.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-8.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-9.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-9.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-10.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-10.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-11.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-11.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-12.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-13.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-13.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-14.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-14.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-15.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-15.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-16.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-16.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-17.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-17.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-18.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-18.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-19.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-19.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-20.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-20.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-21.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-21.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-22.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-22.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-23.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-23.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-24.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-24.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-25.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-25.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-26.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-26.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-27.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-27.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-28.jpg\",\"selected\":true,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-29.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-29.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-30.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-30.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-31.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-31.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-32.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-32.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-33.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-33.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-34.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-34.jpg\",\"selected\":false,\"deg\":0},{\"url\":\"camera-storage\\/22917-250426-110309\\/photo-35.jpg\",\"type\":\"photo\",\"pos\":{\"lat\":11.238641388888889,\"long\":106.25897694444444},\"newUrl\":\"\\/api\\/storage\\/app\\/camera-storage\\/22917-250426-110309\\/photo-35.jpg\",\"selected\":false,\"deg\":0}]",
-    "status": "approve",
-    "created_at": "2026-04-25 11:03:16",
-    "dept_logs": "{\"who\":\"041638\",\"name\":\"NGUY\\u1ec4N TH\\u1ebe L\\u1eee\",\"when\":\"2026-04-28 08:22:17\",\"reason\":null}",
-    "ps_logs": "{\"who\":\"37319\",\"name\":\"L\\u00ca TH\\u1eca HU\\u1ebe\",\"when\":\"2026-04-28 09:42:38\",\"reason\":null}",
-    "ori_folder": "2026-04-28-024239",
-    "bcrypt_id": "VADXiwk8SoAbzjp24PhO",
-    "valid_until": "2026-04-29 09:42:39",
-    "username": "vgdemo2",
-    "name": "vgdemo2",
-    "empno": "vgdemo2",
-    "dept": "TEST",
-    "high_dept": "TEST",
-    "email": "lu.nguyen@spg-sportsgear.com",
-    "app_roles": "[{\"app\": \"camera\", \"role\": \"review\"}, {\"app\": \"vg-ras\", \"role\": \"user\"}, {\"app\": \"vg-visitor\", \"role\": \"review\"}, {\"app\": \"vg-pab\", \"role\": \"user\"}, {\"app\": \"vg-transport\", \"role\": \"user\"}, {\"app\": \"vg-er\", \"role\": \"user\"}, {\"app\": \"vg-elearning\", \"role\": \"user\"}, {\"app\": \"vg-deputy\", \"role\": \"user\"}, {\"app\": \"set-all-to-user-role\", \"role\": \"user\"}, {\"app\": \"aw-visitor\", \"role\": \"user\"}, {\"app\": \"vg-tcv\", \"role\": \"user\"}, {\"app\": \"vg-ept\", \"role\": \"user\"}, {\"app\": \"vg-rac\", \"role\": \"user\"}, {\"app\": \"epm\", \"role\": \"user\"}, {\"app\": \"wm\", \"role\": \"user\"}, {\"app\": \"mcm\", \"role\": \"user\"}, {\"app\": \"vg-di-rfid\", \"role\": \"user\"}, {\"app\": \"vfa\", \"role\": \"user\"}, {\"app\": \"pra\", \"role\": \"user\"}, {\"app\": \"sma\", \"role\": \"user\"}, {\"app\": \"ssr-rfid\", \"role\": \"user\"}, {\"app\": \"vg-pre\", \"role\": \"user\"}, {\"app\": \"vg-pl\", \"role\": \"user\"}, {\"app\": \"vg-ids\", \"role\": \"user\"}, {\"app\": \"vg-avg\", \"role\": \"user\"}, {\"app\": \"vg-bta\", \"role\": \"user\"}, {\"app\": \"vg-bdm\", \"role\": \"user\"}, {\"app\": \"recruiting-report\", \"role\": \"user\"}, {\"app\": \"rpa\", \"role\": \"user\"}, {\"app\": \"demo\", \"role\": \"user\"}, {\"app\": \"demo\", \"role\": \"user\"}, {\"app\": \"aw-transport\", \"role\": \"user\"}, {\"app\": \"aw-camera\", \"role\": \"user\"}, {\"app\": \"cpl\", \"role\": \"user\"}, {\"app\": \"aw-transport-demo\", \"role\": \"user\"}, {\"app\": \"hrm\", \"role\": \"user\"}, {\"app\": \"mpr\", \"role\": \"user\"}, {\"app\": \"local-cctv\", \"role\": \"user\"}, {\"app\": \"aw-rpa\", \"role\": \"user\"}, {\"app\": \"vg-ems\", \"role\": \"user\"}, {\"app\": \"di-kpi\", \"role\": \"user\"}, {\"app\": \"sdpt\", \"role\": \"user\"}, {\"app\": \"fac\", \"role\": \"user\"}, {\"app\": \"aw-mpr\", \"role\": \"user\"}]"
+    "ok": true,
+    "data": [
+        {
+            "folder_name": "001290-20260509-102033AM",
+            "item_count": 4,
+            "created_at": "2026-05-09 10:20:33",
+            "empno": "001290",
+            "name": "NGUY\u1ec4N TH\u1eca KIM LOAN",
+            "dept": "VVG0PLMW",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "006623-20260420-032112PM",
+            "item_count": 24,
+            "created_at": "2026-04-20 15:21:12",
+            "empno": "006623",
+            "name": "L\u1ed8 QU\u1ed0C TR\u1ea0NG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "006699-20260415-024819PM",
+            "item_count": 21,
+            "created_at": "2026-04-15 14:48:19",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260415-030443PM",
+            "item_count": 1,
+            "created_at": "2026-04-15 15:04:43",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260415-032601PM",
+            "item_count": 2,
+            "created_at": "2026-04-15 15:26:01",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260420-025537PM",
+            "item_count": 1,
+            "created_at": "2026-04-20 14:55:37",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260420-031437PM",
+            "item_count": 1,
+            "created_at": "2026-04-20 15:14:37",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260425-013949PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:39:49",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260425-082033AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:20:33",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260425-082246AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:22:46",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-085144AM",
+            "item_count": 8,
+            "created_at": "2026-04-28 08:51:44",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-090407AM",
+            "item_count": 8,
+            "created_at": "2026-04-28 09:04:07",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-090807AM",
+            "item_count": 9,
+            "created_at": "2026-04-28 09:08:07",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-091028AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:10:28",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-092625AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:26:25",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-092900AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:29:00",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-092941AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:29:41",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093005AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:30:05",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093623AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:36:23",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093652AM",
+            "item_count": 5,
+            "created_at": "2026-04-28 09:36:52",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093709AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:37:09",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093744AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:37:44",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006699-20260428-093805AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:38:05",
+            "empno": "006699",
+            "name": "NGUY\u1ec4N TH\u1eca THU HI\u1ec0N",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006731-20260411-095814AM",
+            "item_count": 8,
+            "created_at": "2026-04-11 09:58:14",
+            "empno": "006731",
+            "name": "D\u01af\u01a0NG TH\u1eca H\u01af\u1edcNG",
+            "dept": "VAW0ADGA",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "006731-20260411-100359AM",
+            "item_count": 9,
+            "created_at": "2026-04-11 10:03:59",
+            "empno": "006731",
+            "name": "D\u01af\u01a0NG TH\u1eca H\u01af\u1edcNG",
+            "dept": "VAW0ADGA",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260425-011248PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:12:48",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260425-041217PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:12:17",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260425-082546AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:25:46",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260425-082859AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:28:59",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260425-083628AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:36:28",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010037-20260428-090447AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:04:47",
+            "empno": "010037",
+            "name": "PHAN TH\u1eca XUY\u00caN",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "010755-20260411-124727PM",
+            "item_count": 15,
+            "created_at": "2026-04-11 12:47:27",
+            "empno": "010755",
+            "name": "V\u0168 TH\u1eca B\u1ea0CH TUY\u1ebeT",
+            "dept": "VAW0CIKZ",
+            "high_dept": "VAW0CI"
+        },
+        {
+            "folder_name": "010755-20260416-031542PM",
+            "item_count": 6,
+            "created_at": "2026-04-16 15:15:42",
+            "empno": "010755",
+            "name": "V\u0168 TH\u1eca B\u1ea0CH TUY\u1ebeT",
+            "dept": "VAW0CIKZ",
+            "high_dept": "VAW0CI"
+        },
+        {
+            "folder_name": "010755-20260416-082335AM",
+            "item_count": 17,
+            "created_at": "2026-04-16 08:23:35",
+            "empno": "010755",
+            "name": "V\u0168 TH\u1eca B\u1ea0CH TUY\u1ebeT",
+            "dept": "VAW0CIKZ",
+            "high_dept": "VAW0CI"
+        },
+        {
+            "folder_name": "010755-20260508-124236PM",
+            "item_count": 17,
+            "created_at": "2026-05-08 12:42:36",
+            "empno": "010755",
+            "name": "V\u0168 TH\u1eca B\u1ea0CH TUY\u1ebeT",
+            "dept": "VAW0CIKZ",
+            "high_dept": "VAW0CI"
+        },
+        {
+            "folder_name": "010755-20260509-101720AM",
+            "item_count": 15,
+            "created_at": "2026-05-09 10:17:20",
+            "empno": "010755",
+            "name": "V\u0168 TH\u1eca B\u1ea0CH TUY\u1ebeT",
+            "dept": "VAW0CIKZ",
+            "high_dept": "VAW0CI"
+        },
+        {
+            "folder_name": "011815-20260420-040204PM",
+            "item_count": 9,
+            "created_at": "2026-04-20 16:02:04",
+            "empno": "011815",
+            "name": "PH\u1ea0M TR\u00cd C\u00d4NG T\u00c2M",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "011815-20260420-040238PM",
+            "item_count": 9,
+            "created_at": "2026-04-20 16:02:38",
+            "empno": "011815",
+            "name": "PH\u1ea0M TR\u00cd C\u00d4NG T\u00c2M",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "011815-20260425-034226PM",
+            "item_count": 9,
+            "created_at": "2026-04-25 15:42:26",
+            "empno": "011815",
+            "name": "PH\u1ea0M TR\u00cd C\u00d4NG T\u00c2M",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "011815-20260425-110307AM",
+            "item_count": 9,
+            "created_at": "2026-04-25 11:03:07",
+            "empno": "011815",
+            "name": "PH\u1ea0M TR\u00cd C\u00d4NG T\u00c2M",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "012035-20260425-042107PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:21:07",
+            "empno": "012035",
+            "name": "L\u00ca TH\u1eca B\u00cdCH LY",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012035-20260425-042122PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:21:22",
+            "empno": "012035",
+            "name": "L\u00ca TH\u1eca B\u00cdCH LY",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260418-042844PM",
+            "item_count": 6,
+            "created_at": "2026-04-18 16:28:44",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260420-013308PM",
+            "item_count": 6,
+            "created_at": "2026-04-20 13:33:08",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260421-095905AM",
+            "item_count": 6,
+            "created_at": "2026-04-21 09:59:05",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260421-105240AM",
+            "item_count": 7,
+            "created_at": "2026-04-21 10:52:40",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260422-010701PM",
+            "item_count": 6,
+            "created_at": "2026-04-22 13:07:01",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260423-010738PM",
+            "item_count": 6,
+            "created_at": "2026-04-23 13:07:38",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260504-123744PM",
+            "item_count": 6,
+            "created_at": "2026-05-04 12:37:44",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260505-075147AM",
+            "item_count": 6,
+            "created_at": "2026-05-05 07:51:47",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012363-20260509-091433AM",
+            "item_count": 6,
+            "created_at": "2026-05-09 09:14:33",
+            "empno": "012363",
+            "name": "Le Ngoc Ai",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012576-20260414-015609PM",
+            "item_count": 6,
+            "created_at": "2026-04-14 13:56:09",
+            "empno": "012576",
+            "name": "TR\u01af\u01a0NG M\u1ed8NG C\u00c1C",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012576-20260415-094706AM",
+            "item_count": 6,
+            "created_at": "2026-04-15 09:47:06",
+            "empno": "012576",
+            "name": "TR\u01af\u01a0NG M\u1ed8NG C\u00c1C",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "012576-20260506-125157PM",
+            "item_count": 7,
+            "created_at": "2026-05-06 12:51:57",
+            "empno": "012576",
+            "name": "TR\u01af\u01a0NG M\u1ed8NG C\u00c1C",
+            "dept": "VAW0ADHR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "013804-20260414-103510AM",
+            "item_count": 14,
+            "created_at": "2026-04-14 10:35:10",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260414-110628AM",
+            "item_count": 14,
+            "created_at": "2026-04-14 11:06:28",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260415-110658AM",
+            "item_count": 14,
+            "created_at": "2026-04-15 11:06:58",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260417-011245PM",
+            "item_count": 9,
+            "created_at": "2026-04-17 13:12:45",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260417-124906PM",
+            "item_count": 5,
+            "created_at": "2026-04-17 12:49:06",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260505-030606PM",
+            "item_count": 1,
+            "created_at": "2026-05-05 15:06:06",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260505-033336PM",
+            "item_count": 8,
+            "created_at": "2026-05-05 15:33:36",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260506-040244PM",
+            "item_count": 17,
+            "created_at": "2026-05-06 16:02:44",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260506-102305AM",
+            "item_count": 12,
+            "created_at": "2026-05-06 10:23:05",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-074627AM",
+            "item_count": 17,
+            "created_at": "2026-05-07 07:46:27",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-080651AM",
+            "item_count": 17,
+            "created_at": "2026-05-07 08:06:51",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-082708AM",
+            "item_count": 1,
+            "created_at": "2026-05-07 08:27:08",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-093215AM",
+            "item_count": 17,
+            "created_at": "2026-05-07 09:32:15",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-095328AM",
+            "item_count": 16,
+            "created_at": "2026-05-07 09:53:28",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-100406AM",
+            "item_count": 7,
+            "created_at": "2026-05-07 10:04:06",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-100835AM",
+            "item_count": 7,
+            "created_at": "2026-05-07 10:08:35",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260507-101315AM",
+            "item_count": 7,
+            "created_at": "2026-05-07 10:13:15",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "013804-20260508-022557PM",
+            "item_count": 6,
+            "created_at": "2026-05-08 14:25:57",
+            "empno": "013804",
+            "name": "L\u01b0\u01a1ng Th\u1ecb Kim Ng\u00e2n",
+            "dept": "VAW0CI",
+            "high_dept": "CID"
+        },
+        {
+            "folder_name": "014524-20260413-025606PM",
+            "item_count": 6,
+            "created_at": "2026-04-13 14:56:06",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260417-074739AM",
+            "item_count": 26,
+            "created_at": "2026-04-17 07:47:39",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260417-083014AM",
+            "item_count": 7,
+            "created_at": "2026-04-17 08:30:14",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-085325AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:53:25",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-090213AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:02:13",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-091827AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:18:27",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-092051AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:20:51",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-092509AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:25:09",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-092623AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:26:23",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-093318AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:33:18",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-094115AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:41:15",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260428-110119AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 11:01:19",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260502-081147AM",
+            "item_count": 2,
+            "created_at": "2026-05-02 08:11:47",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260502-081408AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 08:14:08",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-094650AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 09:46:50",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-094738AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 09:47:38",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-100304AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 10:03:04",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-101211AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 10:12:11",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-101922AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 10:19:22",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-102433AM",
+            "item_count": 6,
+            "created_at": "2026-05-11 10:24:33",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "014524-20260511-103140AM",
+            "item_count": 18,
+            "created_at": "2026-05-11 10:31:40",
+            "empno": "014524",
+            "name": "H\u1ed2 Y\u1ebeN NHI",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260411-075841AM",
+            "item_count": 2,
+            "created_at": "2026-04-11 07:58:41",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260413-030212PM",
+            "item_count": 6,
+            "created_at": "2026-04-13 15:02:12",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260425-014638PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:46:38",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260425-014941PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:49:41",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-090416AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:04:16",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-090705AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:07:05",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093711AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:37:11",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093802AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:38:02",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093816AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:38:16",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093855AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:38:55",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093909AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:39:09",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093924AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:39:24",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-093940AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:39:40",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-094027AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:40:27",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260428-094152AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:41:52",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015208-20260511-125346PM",
+            "item_count": 7,
+            "created_at": "2026-05-11 12:53:46",
+            "empno": "015208",
+            "name": "HU\u1ef2NH MINH HI\u1ebeU",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015361-20260425-011113PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:11:13",
+            "empno": "015361",
+            "name": "NGUY\u1ec4N TH\u1eca TRI\u1ec6U VI",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0ADCR"
+        },
+        {
+            "folder_name": "015361-20260425-081453AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:14:53",
+            "empno": "015361",
+            "name": "NGUY\u1ec4N TH\u1eca TRI\u1ec6U VI",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0ADCR"
+        },
+        {
+            "folder_name": "015361-20260425-084207AM",
+            "item_count": 7,
+            "created_at": "2026-04-25 08:42:07",
+            "empno": "015361",
+            "name": "NGUY\u1ec4N TH\u1eca TRI\u1ec6U VI",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0ADCR"
+        },
+        {
+            "folder_name": "015592-20260411-085557AM",
+            "item_count": 31,
+            "created_at": "2026-04-11 08:55:57",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260411-100231AM",
+            "item_count": 2,
+            "created_at": "2026-04-11 10:02:31",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260413-025333PM",
+            "item_count": 6,
+            "created_at": "2026-04-13 14:53:33",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260415-012049PM",
+            "item_count": 1,
+            "created_at": "2026-04-15 13:20:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260415-082321AM",
+            "item_count": 3,
+            "created_at": "2026-04-15 08:23:21",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260415-082453AM",
+            "item_count": 3,
+            "created_at": "2026-04-15 08:24:53",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-011617PM",
+            "item_count": 2,
+            "created_at": "2026-04-16 13:16:17",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-012830PM",
+            "item_count": 1,
+            "created_at": "2026-04-16 13:28:30",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-013444PM",
+            "item_count": 2,
+            "created_at": "2026-04-16 13:34:44",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-013447PM",
+            "item_count": 1,
+            "created_at": "2026-04-16 13:34:47",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-013729PM",
+            "item_count": 1,
+            "created_at": "2026-04-16 13:37:29",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-123028PM",
+            "item_count": 8,
+            "created_at": "2026-04-16 12:30:28",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260416-123107PM",
+            "item_count": 18,
+            "created_at": "2026-04-16 12:31:07",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260417-085252AM",
+            "item_count": 1,
+            "created_at": "2026-04-17 08:52:52",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260418-042250PM",
+            "item_count": 16,
+            "created_at": "2026-04-18 16:22:50",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260421-075842AM",
+            "item_count": 7,
+            "created_at": "2026-04-21 07:58:42",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260421-090901AM",
+            "item_count": 16,
+            "created_at": "2026-04-21 09:09:01",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260421-091956AM",
+            "item_count": 17,
+            "created_at": "2026-04-21 09:19:56",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260421-093856AM",
+            "item_count": 17,
+            "created_at": "2026-04-21 09:38:56",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260423-015138PM",
+            "item_count": 1,
+            "created_at": "2026-04-23 13:51:38",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260423-015145PM",
+            "item_count": 1,
+            "created_at": "2026-04-23 13:51:45",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260423-020625PM",
+            "item_count": 16,
+            "created_at": "2026-04-23 14:06:25",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-015231PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:52:31",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-015348PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 13:53:48",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-020231PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 14:02:31",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-020801PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 14:08:01",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-042450PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:24:50",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-080200AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:02:00",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-080312AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:03:12",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-080325AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:03:25",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-080544AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:05:44",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-081438AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:14:38",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-082549AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 08:25:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-085656AM",
+            "item_count": 7,
+            "created_at": "2026-04-25 08:56:56",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-104623AM",
+            "item_count": 6,
+            "created_at": "2026-04-25 10:46:23",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-104744AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 10:47:44",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-112303AM",
+            "item_count": 1,
+            "created_at": "2026-04-25 11:23:03",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260425-123455PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 12:34:55",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-021304PM",
+            "item_count": 4,
+            "created_at": "2026-04-28 14:13:04",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-031149PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 15:11:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-041501PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 16:15:01",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-041647PM",
+            "item_count": 3,
+            "created_at": "2026-04-28 16:16:47",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-042330PM",
+            "item_count": 2,
+            "created_at": "2026-04-28 16:23:30",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-074320AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 07:43:20",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-081528AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:15:28",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-081535AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:15:35",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-081603AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:16:03",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-081704AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:17:04",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-082414AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:24:14",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-084845AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:48:45",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-085323AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:53:23",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-085515AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:55:15",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-085906AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 08:59:06",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-091121AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:11:21",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-091854AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:18:54",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-091937AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:19:37",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-092916AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:29:16",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-093020AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:30:20",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-093223AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:32:23",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-095937AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:59:37",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-100538AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:05:38",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-100700AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:07:00",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-101846AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:18:46",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102101AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:21:01",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102408AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:24:08",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102511AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:25:11",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102549AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:25:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102628AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:26:28",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-102849AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:28:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-103144AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:31:44",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-103312AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:33:12",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-103408AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:34:08",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-103427AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:34:27",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-105916AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:59:16",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-110235AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 11:02:35",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-110300AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 11:03:00",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-110733AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 11:07:33",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-124132PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 12:41:32",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-124138PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 12:41:38",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260428-124146PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 12:41:46",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-012351PM",
+            "item_count": 2,
+            "created_at": "2026-04-29 13:23:51",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-035641PM",
+            "item_count": 1,
+            "created_at": "2026-04-29 15:56:41",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-035651PM",
+            "item_count": 1,
+            "created_at": "2026-04-29 15:56:51",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-040903PM",
+            "item_count": 1,
+            "created_at": "2026-04-29 16:09:03",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-040958PM",
+            "item_count": 1,
+            "created_at": "2026-04-29 16:09:58",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-042443PM",
+            "item_count": 2,
+            "created_at": "2026-04-29 16:24:43",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-042607PM",
+            "item_count": 2,
+            "created_at": "2026-04-29 16:26:07",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-080527AM",
+            "item_count": 6,
+            "created_at": "2026-04-29 08:05:27",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-083346AM",
+            "item_count": 19,
+            "created_at": "2026-04-29 08:33:46",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-110114AM",
+            "item_count": 11,
+            "created_at": "2026-04-29 11:01:14",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260429-123315PM",
+            "item_count": 2,
+            "created_at": "2026-04-29 12:33:15",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-020913PM",
+            "item_count": 10,
+            "created_at": "2026-05-02 14:09:13",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-095809AM",
+            "item_count": 2,
+            "created_at": "2026-05-02 09:58:09",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-095914AM",
+            "item_count": 2,
+            "created_at": "2026-05-02 09:59:14",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-100945AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:09:45",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-100954AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:09:54",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-100959AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:09:59",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-101004AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:10:04",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-104023AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:40:23",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-105142AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:51:42",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-105148AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 10:51:48",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-111644AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 11:16:44",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-111652AM",
+            "item_count": 1,
+            "created_at": "2026-05-02 11:16:52",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-123225PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:32:25",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-123233PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:32:33",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-123932PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:39:32",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-123939PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:39:39",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-123946PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:39:46",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-124854PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:48:54",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260502-124901PM",
+            "item_count": 1,
+            "created_at": "2026-05-02 12:49:01",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-012359PM",
+            "item_count": 2,
+            "created_at": "2026-05-04 13:23:59",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-012513PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 13:25:13",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-012521PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 13:25:21",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-013305PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 13:33:05",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-013314PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 13:33:14",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-042535PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 16:25:35",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-042647PM",
+            "item_count": 11,
+            "created_at": "2026-05-04 16:26:47",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-042656PM",
+            "item_count": 1,
+            "created_at": "2026-05-04 16:26:56",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-075843AM",
+            "item_count": 1,
+            "created_at": "2026-05-04 07:58:43",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-082727AM",
+            "item_count": 2,
+            "created_at": "2026-05-04 08:27:27",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260504-084802AM",
+            "item_count": 3,
+            "created_at": "2026-05-04 08:48:02",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260506-084949AM",
+            "item_count": 7,
+            "created_at": "2026-05-06 08:49:49",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260506-093609AM",
+            "item_count": 7,
+            "created_at": "2026-05-06 09:36:09",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015592-20260509-075437AM",
+            "item_count": 9,
+            "created_at": "2026-05-09 07:54:37",
+            "empno": "015592",
+            "name": "L\u00fd Ho\u00e0ng H\u00e2n",
+            "dept": "VAW0ADCR03",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015710-20260507-082554AM",
+            "item_count": 4,
+            "created_at": "2026-05-07 08:25:54",
+            "empno": "015710",
+            "name": "\u0110A\u0300O TU\u00c2\u0301N KI\u00ca\u0323T",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015710-20260511-041527PM",
+            "item_count": 14,
+            "created_at": "2026-05-11 16:15:27",
+            "empno": "015710",
+            "name": "\u0110A\u0300O TU\u00c2\u0301N KI\u00ca\u0323T",
+            "dept": "VAW0ADCR",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015746-20260416-110627AM",
+            "item_count": 23,
+            "created_at": "2026-04-16 11:06:27",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-040649PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:06:49",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-040946PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:09:46",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042050PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:20:50",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042423PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:24:23",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042542PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:25:42",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042607PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:26:07",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042633PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:26:33",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042702PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:27:02",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-042740PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:27:40",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260425-043015PM",
+            "item_count": 1,
+            "created_at": "2026-04-25 16:30:15",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-090547AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:05:47",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-090556AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:05:56",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-090727AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:07:27",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-090805AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:08:05",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-090943AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:09:43",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-091014AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:10:14",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-091138AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:11:38",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-091446AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:14:46",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-091618AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:16:18",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-092021AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:20:21",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-092113AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:21:13",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-092153AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:21:53",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-092309AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:23:09",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-092912AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:29:12",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-093105AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:31:05",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-093426AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:34:26",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-093433AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:34:33",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-093454AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:34:54",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-094823AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:48:23",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-094912AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:49:12",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-095029AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:50:29",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-095222AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:52:22",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-095318AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:53:18",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-095408AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:54:08",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-095504AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:55:04",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-100218AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:02:18",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-100743AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:07:43",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-101634AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:16:34",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-101658AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:16:58",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-102209AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:22:09",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-102328AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:23:28",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-102442AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:24:42",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-102519AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:25:19",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-102610AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:26:10",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103239AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:32:39",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103358AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:33:58",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103420AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:34:20",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103441AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:34:41",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103449AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:34:49",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-103543AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:35:43",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-104003AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:40:03",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-104925AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:49:25",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-105043AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:50:43",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-105138AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:51:38",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-105241AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:52:41",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-105425AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:54:25",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260428-105518AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:55:18",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260507-025135PM",
+            "item_count": 23,
+            "created_at": "2026-05-07 14:51:35",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260507-025312PM",
+            "item_count": 23,
+            "created_at": "2026-05-07 14:53:12",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260507-025421PM",
+            "item_count": 23,
+            "created_at": "2026-05-07 14:54:21",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260508-104842AM",
+            "item_count": 7,
+            "created_at": "2026-05-08 10:48:42",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260508-111708AM",
+            "item_count": 23,
+            "created_at": "2026-05-08 11:17:08",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260508-111749AM",
+            "item_count": 5,
+            "created_at": "2026-05-08 11:17:49",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015746-20260508-123004PM",
+            "item_count": 7,
+            "created_at": "2026-05-08 12:30:04",
+            "empno": "015746",
+            "name": "\u0110\u1eb7ng Ng\u1ecdc B\u1ea3o Tr\u00e2m",
+            "dept": "VAW",
+            "high_dept": "VAW"
+        },
+        {
+            "folder_name": "015801-20260423-034325PM",
+            "item_count": 7,
+            "created_at": "2026-04-23 15:43:25",
+            "empno": "015801",
+            "name": "NGUY\u1ec4N H\u1eeeU \u0110\u1ee8C",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260428-090724AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:07:24",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260428-091155AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:11:55",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260506-093927AM",
+            "item_count": 3,
+            "created_at": "2026-05-06 09:39:27",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260506-094551AM",
+            "item_count": 6,
+            "created_at": "2026-05-06 09:45:51",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260507-011223PM",
+            "item_count": 6,
+            "created_at": "2026-05-07 13:12:23",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260507-011536PM",
+            "item_count": 7,
+            "created_at": "2026-05-07 13:15:36",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260507-011625PM",
+            "item_count": 9,
+            "created_at": "2026-05-07 13:16:25",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "015830-20260507-011719PM",
+            "item_count": 6,
+            "created_at": "2026-05-07 13:17:19",
+            "empno": "015830",
+            "name": "Nguy\u1ec5n T\u00fa Anh",
+            "dept": "VAW0ADCR02",
+            "high_dept": "VAW0AD"
+        },
+        {
+            "folder_name": "022678-20260428-091949AM",
+            "item_count": 21,
+            "created_at": "2026-04-28 09:19:49",
+            "empno": "022678",
+            "name": "NGUY\u1ec4N NG\u1eccC QUY\u1ec0N",
+            "dept": "VVG0PDB11",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "026591-20260413-101113AM",
+            "item_count": 14,
+            "created_at": "2026-04-13 10:11:13",
+            "empno": "026591",
+            "name": "L\u00ca TH\u1eca PH\u01af\u01a0NG THANH",
+            "dept": "VVG0PDB11",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "026591-20260413-123204PM",
+            "item_count": 14,
+            "created_at": "2026-04-13 12:32:04",
+            "empno": "026591",
+            "name": "L\u00ca TH\u1eca PH\u01af\u01a0NG THANH",
+            "dept": "VVG0PDB11",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "026591-20260511-123728PM",
+            "item_count": 22,
+            "created_at": "2026-05-11 12:37:28",
+            "empno": "026591",
+            "name": "L\u00ca TH\u1eca PH\u01af\u01a0NG THANH",
+            "dept": "VVG0PDB11",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260420-032805PM",
+            "item_count": 8,
+            "created_at": "2026-04-20 15:28:05",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260428-125252PM",
+            "item_count": 6,
+            "created_at": "2026-04-28 12:52:52",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260504-111131AM",
+            "item_count": 3,
+            "created_at": "2026-05-04 11:11:31",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260504-111411AM",
+            "item_count": 3,
+            "created_at": "2026-05-04 11:14:11",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260511-025444PM",
+            "item_count": 6,
+            "created_at": "2026-05-11 14:54:44",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "029140-20260511-025752PM",
+            "item_count": 1,
+            "created_at": "2026-05-11 14:57:52",
+            "empno": "029140",
+            "name": "NGUY\u1ec4N TH\u1eca H\u1ed2NG NHUNG",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "038337-20260415-110719AM",
+            "item_count": 99,
+            "created_at": "2026-04-15 11:07:19",
+            "empno": "038337",
+            "name": "NGUY\u1ec4N TH\u1eca KIM \u0110\u00c0O",
+            "dept": "VVG0DITH02",
+            "high_dept": "VVG0DI"
+        },
+        {
+            "folder_name": "038337-20260416-095852AM",
+            "item_count": 86,
+            "created_at": "2026-04-16 09:58:52",
+            "empno": "038337",
+            "name": "NGUY\u1ec4N TH\u1eca KIM \u0110\u00c0O",
+            "dept": "VVG0DITH02",
+            "high_dept": "VVG0DI"
+        },
+        {
+            "folder_name": "038337-20260423-074841AM",
+            "item_count": 17,
+            "created_at": "2026-04-23 07:48:41",
+            "empno": "038337",
+            "name": "NGUY\u1ec4N TH\u1eca KIM \u0110\u00c0O",
+            "dept": "VVG0DITH02",
+            "high_dept": "VVG0DI"
+        },
+        {
+            "folder_name": "039477-20260504-103633AM",
+            "item_count": 12,
+            "created_at": "2026-05-04 10:36:33",
+            "empno": "039477",
+            "name": "NGUY\u1ec4N TH\u1eca B\u00cdCH NGA",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "041638-20260428-015059PM",
+            "item_count": 2,
+            "created_at": "2026-04-28 13:50:59",
+            "empno": "041638",
+            "name": "NGUY\u1ec4N TH\u1ebe L\u1eee",
+            "dept": "TIT00302",
+            "high_dept": "TIT00302"
+        },
+        {
+            "folder_name": "041638-20260428-015314PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:53:14",
+            "empno": "041638",
+            "name": "NGUY\u1ec4N TH\u1ebe L\u1eee",
+            "dept": "TIT00302",
+            "high_dept": "TIT00302"
+        },
+        {
+            "folder_name": "043640-20260413-075657AM",
+            "item_count": 18,
+            "created_at": "2026-04-13 07:56:57",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "043640-20260413-102308AM",
+            "item_count": 43,
+            "created_at": "2026-04-13 10:23:08",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "043640-20260417-041904PM",
+            "item_count": 36,
+            "created_at": "2026-04-17 16:19:04",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "043640-20260423-010128PM",
+            "item_count": 43,
+            "created_at": "2026-04-23 13:01:28",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "043640-20260504-014729PM",
+            "item_count": 12,
+            "created_at": "2026-05-04 13:47:29",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "043640-20260509-092207AM",
+            "item_count": 25,
+            "created_at": "2026-05-09 09:22:07",
+            "empno": "043640",
+            "name": "\u0110\u1ed6 TH\u1eca M\u1ef8 L\u1ec6",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "046384-20260415-124056PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 12:40:56",
+            "empno": "046384",
+            "name": "Le Hong Xuan An",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046384-20260415-124116PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 12:41:16",
+            "empno": "046384",
+            "name": "Le Hong Xuan An",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046384-20260415-124251PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 12:42:51",
+            "empno": "046384",
+            "name": "Le Hong Xuan An",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046384-20260415-124342PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 12:43:42",
+            "empno": "046384",
+            "name": "Le Hong Xuan An",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046386-20260413-020951PM",
+            "item_count": 125,
+            "created_at": "2026-04-13 14:09:51",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260413-020958PM",
+            "item_count": 136,
+            "created_at": "2026-04-13 14:09:58",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260414-101241AM",
+            "item_count": 85,
+            "created_at": "2026-04-14 10:12:41",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260415-034630PM",
+            "item_count": 106,
+            "created_at": "2026-04-15 15:46:30",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260418-103156AM",
+            "item_count": 341,
+            "created_at": "2026-04-18 10:31:56",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260418-103202AM",
+            "item_count": 87,
+            "created_at": "2026-04-18 10:32:02",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260420-042504PM",
+            "item_count": 34,
+            "created_at": "2026-04-20 16:25:04",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260420-110121AM",
+            "item_count": 549,
+            "created_at": "2026-04-20 11:01:21",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260422-033027PM",
+            "item_count": 50,
+            "created_at": "2026-04-22 15:30:27",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260423-015858PM",
+            "item_count": 20,
+            "created_at": "2026-04-23 13:58:58",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260425-041021PM",
+            "item_count": 475,
+            "created_at": "2026-04-25 16:10:21",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260429-010959PM",
+            "item_count": 37,
+            "created_at": "2026-04-29 13:09:59",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260502-080536AM",
+            "item_count": 160,
+            "created_at": "2026-05-02 08:05:36",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260502-083945AM",
+            "item_count": 84,
+            "created_at": "2026-05-02 08:39:45",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260505-104831AM",
+            "item_count": 65,
+            "created_at": "2026-05-05 10:48:31",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260506-034853PM",
+            "item_count": 86,
+            "created_at": "2026-05-06 15:48:53",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260506-105645AM",
+            "item_count": 41,
+            "created_at": "2026-05-06 10:56:45",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260507-020438PM",
+            "item_count": 65,
+            "created_at": "2026-05-07 14:04:38",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046386-20260509-092823AM",
+            "item_count": 377,
+            "created_at": "2026-05-09 09:28:23",
+            "empno": "046386",
+            "name": "Tran Vu Hao",
+            "dept": "VVG0ADIE",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "046623-20260429-025151PM",
+            "item_count": 5,
+            "created_at": "2026-04-29 14:51:51",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260429-123237PM",
+            "item_count": 1,
+            "created_at": "2026-04-29 12:32:37",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260429-123340PM",
+            "item_count": 5,
+            "created_at": "2026-04-29 12:33:40",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-100525AM",
+            "item_count": 5,
+            "created_at": "2026-05-02 10:05:25",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-100605AM",
+            "item_count": 5,
+            "created_at": "2026-05-02 10:06:05",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-100636AM",
+            "item_count": 5,
+            "created_at": "2026-05-02 10:06:36",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-100731AM",
+            "item_count": 5,
+            "created_at": "2026-05-02 10:07:31",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-104418AM",
+            "item_count": 5,
+            "created_at": "2026-05-02 10:44:18",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046623-20260502-125800PM",
+            "item_count": 2,
+            "created_at": "2026-05-02 12:58:00",
+            "empno": "046623",
+            "name": "NGUY\u1ec4N TH\u1eca KIM NG\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-094711AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:47:11",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-094734AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:47:34",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-094838AM",
+            "item_count": 5,
+            "created_at": "2026-04-28 09:48:38",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-094928AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:49:28",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-094946AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:49:46",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095100AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:51:00",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095117AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:51:17",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095406AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:54:06",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095516AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:55:16",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095622AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:56:22",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095643AM",
+            "item_count": 2,
+            "created_at": "2026-04-28 09:56:43",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095750AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:57:50",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095758AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:57:58",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095804AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:58:04",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046676-20260428-095809AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 09:58:09",
+            "empno": "046676",
+            "name": "PH\u1ea0M \u0110\u00d4NG TH\u00c0NH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "046692-20260423-011401PM",
+            "item_count": 20,
+            "created_at": "2026-04-23 13:14:01",
+            "empno": "046692",
+            "name": "THI\u1ec0U KH\u00c1NH H\u01afNG",
+            "dept": "VVG0ADCR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "047113-20260415-105006AM",
+            "item_count": 20,
+            "created_at": "2026-04-15 10:50:06",
+            "empno": "047113",
+            "name": "T\u00d4 TH\u1eca B\u0102NG TUY\u1ec0N",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047113-20260416-123234PM",
+            "item_count": 5,
+            "created_at": "2026-04-16 12:32:34",
+            "empno": "047113",
+            "name": "T\u00d4 TH\u1eca B\u0102NG TUY\u1ec0N",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260411-014738PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 13:47:38",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260411-014821PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 13:48:21",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260411-014909PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 13:49:09",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260411-020258PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 14:02:58",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260424-030543PM",
+            "item_count": 5,
+            "created_at": "2026-04-24 15:05:43",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260424-030639PM",
+            "item_count": 5,
+            "created_at": "2026-04-24 15:06:39",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260424-035346PM",
+            "item_count": 5,
+            "created_at": "2026-04-24 15:53:46",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047216-20260429-030702PM",
+            "item_count": 5,
+            "created_at": "2026-04-29 15:07:02",
+            "empno": "047216",
+            "name": "V\u00d5 TH\u1eca C\u1ea8M TI\u00caN",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260413-024221PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 14:42:21",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260413-024425PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 14:44:25",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260413-024558PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 14:45:58",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260413-040859PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 16:08:59",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260413-041043PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 16:10:43",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260417-104128AM",
+            "item_count": 5,
+            "created_at": "2026-04-17 10:41:28",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047269-20260417-104432AM",
+            "item_count": 5,
+            "created_at": "2026-04-17 10:44:32",
+            "empno": "047269",
+            "name": "NGUY\u1ec4N V\u0102N HOA",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047339-20260415-123322PM",
+            "item_count": 15,
+            "created_at": "2026-04-15 12:33:22",
+            "empno": "047339",
+            "name": "NGUY\u1ec4N TH\u1eca KIM QUY\u00caN",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260423-123926PM",
+            "item_count": 10,
+            "created_at": "2026-04-23 12:39:26",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260423-124101PM",
+            "item_count": 5,
+            "created_at": "2026-04-23 12:41:01",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260424-023337PM",
+            "item_count": 10,
+            "created_at": "2026-04-24 14:33:37",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260424-031608PM",
+            "item_count": 2,
+            "created_at": "2026-04-24 15:16:08",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260424-040159PM",
+            "item_count": 2,
+            "created_at": "2026-04-24 16:01:59",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047340-20260504-014842PM",
+            "item_count": 5,
+            "created_at": "2026-05-04 13:48:42",
+            "empno": "047340",
+            "name": "Ph\u1ea1m \u0110\u0103ng Kh\u01b0\u01a1ng",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047457-20260417-110143AM",
+            "item_count": 5,
+            "created_at": "2026-04-17 11:01:43",
+            "empno": "047457",
+            "name": "L\u00ca TH\u1ea2O TRINH",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260421-034917PM",
+            "item_count": 5,
+            "created_at": "2026-04-21 15:49:17",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260421-035204PM",
+            "item_count": 5,
+            "created_at": "2026-04-21 15:52:04",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260421-041744PM",
+            "item_count": 5,
+            "created_at": "2026-04-21 16:17:44",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-022419PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:24:19",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-022754PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:27:54",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-022834PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:28:34",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-022856PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:28:56",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-023023PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:30:23",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-023054PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:30:54",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-023153PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:31:53",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047526-20260428-023216PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:32:16",
+            "empno": "047526",
+            "name": "D\u01af\u01a0NG M\u1ef8 QUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047700-20260411-013826PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 13:38:26",
+            "empno": "047700",
+            "name": "PH\u1ea0M NG\u1eccC H\u00c2N H\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047700-20260411-013916PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 13:39:16",
+            "empno": "047700",
+            "name": "PH\u1ea0M NG\u1eccC H\u00c2N H\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047700-20260424-034518PM",
+            "item_count": 5,
+            "created_at": "2026-04-24 15:45:18",
+            "empno": "047700",
+            "name": "PH\u1ea0M NG\u1eccC H\u00c2N H\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047700-20260429-041031PM",
+            "item_count": 5,
+            "created_at": "2026-04-29 16:10:31",
+            "empno": "047700",
+            "name": "PH\u1ea0M NG\u1eccC H\u00c2N H\u00c2N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "047888-20260509-103420AM",
+            "item_count": 4,
+            "created_at": "2026-05-09 10:34:20",
+            "empno": "047888",
+            "name": "PH\u1ea0M TH\u1eca Y\u1ebeN NHI",
+            "dept": "VVG",
+            "high_dept": "VVG"
+        },
+        {
+            "folder_name": "048055-20260429-103645AM",
+            "item_count": 5,
+            "created_at": "2026-04-29 10:36:45",
+            "empno": "048055",
+            "name": "NGUY\u1ec4N T\u1ea4N TO\u00c0N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "048055-20260429-104255AM",
+            "item_count": 5,
+            "created_at": "2026-04-29 10:42:55",
+            "empno": "048055",
+            "name": "NGUY\u1ec4N T\u1ea4N TO\u00c0N",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "048285-20260414-075908AM",
+            "item_count": 5,
+            "created_at": "2026-04-14 07:59:08",
+            "empno": "048285",
+            "name": "TR\u1ea6N \u0110\u00d4NG NGUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "048285-20260414-081121AM",
+            "item_count": 5,
+            "created_at": "2026-04-14 08:11:21",
+            "empno": "048285",
+            "name": "TR\u1ea6N \u0110\u00d4NG NGUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "048683-20260415-094018AM",
+            "item_count": 8,
+            "created_at": "2026-04-15 09:40:18",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260415-094036AM",
+            "item_count": 8,
+            "created_at": "2026-04-15 09:40:36",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260415-100958AM",
+            "item_count": 8,
+            "created_at": "2026-04-15 10:09:58",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260415-101019AM",
+            "item_count": 8,
+            "created_at": "2026-04-15 10:10:19",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260421-024341PM",
+            "item_count": 8,
+            "created_at": "2026-04-21 14:43:41",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260421-024406PM",
+            "item_count": 8,
+            "created_at": "2026-04-21 14:44:06",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260506-123603PM",
+            "item_count": 10,
+            "created_at": "2026-05-06 12:36:03",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048683-20260509-104542AM",
+            "item_count": 6,
+            "created_at": "2026-05-09 10:45:42",
+            "empno": "048683",
+            "name": "HU\u1ef2NH T\u1ea4N KHA",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "048774-20260422-010852PM",
+            "item_count": 1,
+            "created_at": "2026-04-22 13:08:52",
+            "empno": "048774",
+            "name": "NGUY\u1ec4N PH\u01af\u01a0NG HUY",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260411-033725PM",
+            "item_count": 10,
+            "created_at": "2026-04-11 15:37:25",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-022142PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:21:42",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-022212PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:22:12",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-022253PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:22:53",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-023412PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:34:12",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-023500PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:35:00",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-023933PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:39:33",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-024048PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:40:48",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-024126PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:41:26",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-024337PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:43:37",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-025326PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 14:53:26",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-030017PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 15:00:17",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-030029PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 15:00:29",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-030039PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 15:00:39",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "05344-20260428-030050PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 15:00:50",
+            "empno": "05344",
+            "name": "V\u00d5 TH\u1eca KI\u1ec0U DUY\u00caN",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "20160-20260502-020519PM",
+            "item_count": 20,
+            "created_at": "2026-05-02 14:05:19",
+            "empno": "20160",
+            "name": "L\u00ca TH\u1eca PH\u01af\u01a0NG",
+            "dept": "VVG0DVDV01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "23327-20260411-035523PM",
+            "item_count": 7,
+            "created_at": "2026-04-11 15:55:23",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260415-074633AM",
+            "item_count": 9,
+            "created_at": "2026-04-15 07:46:33",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260417-024040PM",
+            "item_count": 7,
+            "created_at": "2026-04-17 14:40:40",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260417-103604AM",
+            "item_count": 25,
+            "created_at": "2026-04-17 10:36:04",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260417-103708AM",
+            "item_count": 8,
+            "created_at": "2026-04-17 10:37:08",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260420-014459PM",
+            "item_count": 21,
+            "created_at": "2026-04-20 13:44:59",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260420-014540PM",
+            "item_count": 21,
+            "created_at": "2026-04-20 13:45:40",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260421-125343PM",
+            "item_count": 4,
+            "created_at": "2026-04-21 12:53:43",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260423-074951AM",
+            "item_count": 149,
+            "created_at": "2026-04-23 07:49:51",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260506-030802PM",
+            "item_count": 11,
+            "created_at": "2026-05-06 15:08:02",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260506-030900PM",
+            "item_count": 2,
+            "created_at": "2026-05-06 15:09:00",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "23327-20260511-015852PM",
+            "item_count": 24,
+            "created_at": "2026-05-11 13:58:52",
+            "empno": "23327",
+            "name": "PH\u1ea0M TH\u1eca M\u1ef8 DUY\u00caN",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "28473-20260414-124314PM",
+            "item_count": 6,
+            "created_at": "2026-04-14 12:43:14",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "28473-20260415-092125AM",
+            "item_count": 4,
+            "created_at": "2026-04-15 09:21:25",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "28473-20260418-084457AM",
+            "item_count": 4,
+            "created_at": "2026-04-18 08:44:57",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "28473-20260418-084610AM",
+            "item_count": 1,
+            "created_at": "2026-04-18 08:46:10",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "28473-20260422-100637AM",
+            "item_count": 3,
+            "created_at": "2026-04-22 10:06:37",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "28473-20260424-091753AM",
+            "item_count": 5,
+            "created_at": "2026-04-24 09:17:53",
+            "empno": "28473",
+            "name": "Ph\u1ea1m Th\u1ecb Th\u00fay",
+            "dept": "VVG0QCQA32",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "31117-20260421-124219PM",
+            "item_count": 5,
+            "created_at": "2026-04-21 12:42:19",
+            "empno": "31117",
+            "name": "NGUY\u1ec4N TH\u1eca TH\u1ea2O VY",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "31524-20260420-110953AM",
+            "item_count": 15,
+            "created_at": "2026-04-20 11:09:53",
+            "empno": "31524",
+            "name": "Dang Ngoc Hoang Lam",
+            "dept": "VVG0PDB10O",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "35222-20260420-101951AM",
+            "item_count": 30,
+            "created_at": "2026-04-20 10:19:51",
+            "empno": "35222",
+            "name": "NGUY\u1ec4N H\u1eeeU NH\u00c2N",
+            "dept": "VVG0CIMM01",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "37276-20260414-074438AM",
+            "item_count": 14,
+            "created_at": "2026-04-14 07:44:38",
+            "empno": "37276",
+            "name": "PH\u1ea0M TH\u1eca ANH \u0110\u00c0O",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "37276-20260414-074453AM",
+            "item_count": 18,
+            "created_at": "2026-04-14 07:44:53",
+            "empno": "37276",
+            "name": "PH\u1ea0M TH\u1eca ANH \u0110\u00c0O",
+            "dept": "VVG0ADHR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "38178-20260413-091518AM",
+            "item_count": 9,
+            "created_at": "2026-04-13 09:15:18",
+            "empno": "38178",
+            "name": "TR\u1ea6N TH\u1eca KIM THI",
+            "dept": "VVG0CITH",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "38178-20260413-103843AM",
+            "item_count": 1,
+            "created_at": "2026-04-13 10:38:43",
+            "empno": "38178",
+            "name": "TR\u1ea6N TH\u1eca KIM THI",
+            "dept": "VVG0CITH",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "38178-20260421-091058AM",
+            "item_count": 9,
+            "created_at": "2026-04-21 09:10:58",
+            "empno": "38178",
+            "name": "TR\u1ea6N TH\u1eca KIM THI",
+            "dept": "VVG0CITH",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "38309-20260502-023129PM",
+            "item_count": 17,
+            "created_at": "2026-05-02 14:31:29",
+            "empno": "38309",
+            "name": "Li\u00eau Th\u1ea3o Nguy\u00ean",
+            "dept": "VVG0QCQA12",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "38309-20260502-024432PM",
+            "item_count": 3,
+            "created_at": "2026-05-02 14:44:32",
+            "empno": "38309",
+            "name": "Li\u00eau Th\u1ea3o Nguy\u00ean",
+            "dept": "VVG0QCQA12",
+            "high_dept": "VVG0QC"
+        },
+        {
+            "folder_name": "39307-20260504-105912AM",
+            "item_count": 12,
+            "created_at": "2026-05-04 10:59:12",
+            "empno": "39307",
+            "name": "PH\u1ea0M NGUY\u1ec4N B\u1ea2O NG\u1eccC",
+            "dept": "VVG0PDB12",
+            "high_dept": "VVG0PD"
+        },
+        {
+            "folder_name": "39808-20260509-030546PM",
+            "item_count": 43,
+            "created_at": "2026-05-09 15:05:46",
+            "empno": "39808",
+            "name": "H\u1ed2 NGUY\u1ec4N KIM NG\u00c2N",
+            "dept": "VVG0CIKZ02",
+            "high_dept": "VVG0CI"
+        },
+        {
+            "folder_name": "41155-20260415-012320PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 13:23:20",
+            "empno": "41155",
+            "name": "L\u01afU TH\u1eca B\u00cdCH H\u00c0",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41155-20260415-012915PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 13:29:15",
+            "empno": "41155",
+            "name": "L\u01afU TH\u1eca B\u00cdCH H\u00c0",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41155-20260415-013213PM",
+            "item_count": 5,
+            "created_at": "2026-04-15 13:32:13",
+            "empno": "41155",
+            "name": "L\u01afU TH\u1eca B\u00cdCH H\u00c0",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41387-20260415-014522PM",
+            "item_count": 9,
+            "created_at": "2026-04-15 13:45:22",
+            "empno": "41387",
+            "name": "\u0110\u00c0O QU\u1ed0C \u0110\u1ea0T",
+            "dept": "VVG",
+            "high_dept": "VVG"
+        },
+        {
+            "folder_name": "41387-20260425-124040PM",
+            "item_count": 23,
+            "created_at": "2026-04-25 12:40:40",
+            "empno": "41387",
+            "name": "\u0110\u00c0O QU\u1ed0C \u0110\u1ea0T",
+            "dept": "VVG",
+            "high_dept": "VVG"
+        },
+        {
+            "folder_name": "41496-20260411-034932PM",
+            "item_count": 15,
+            "created_at": "2026-04-11 15:49:32",
+            "empno": "41496",
+            "name": "NGUY\u1ec4N TH\u1eca NG\u1eccC LINH",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41496-20260423-123952PM",
+            "item_count": 15,
+            "created_at": "2026-04-23 12:39:52",
+            "empno": "41496",
+            "name": "NGUY\u1ec4N TH\u1eca NG\u1eccC LINH",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41840-20260421-031603PM",
+            "item_count": 5,
+            "created_at": "2026-04-21 15:16:03",
+            "empno": "41840",
+            "name": "PH\u1ea0M PH\u00c1T T\u00c0I",
+            "dept": "VVG0ADCR",
+            "high_dept": "VVG0AD"
+        },
+        {
+            "folder_name": "41853-20260411-024455PM",
+            "item_count": 5,
+            "created_at": "2026-04-11 14:44:55",
+            "empno": "41853",
+            "name": "PH\u1ea0M TR\u01af\u1edcNG GIANG",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41853-20260429-033709PM",
+            "item_count": 20,
+            "created_at": "2026-04-29 15:37:09",
+            "empno": "41853",
+            "name": "PH\u1ea0M TR\u01af\u1edcNG GIANG",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41853-20260429-033853PM",
+            "item_count": 20,
+            "created_at": "2026-04-29 15:38:53",
+            "empno": "41853",
+            "name": "PH\u1ea0M TR\u01af\u1edcNG GIANG",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41853-20260429-034002PM",
+            "item_count": 15,
+            "created_at": "2026-04-29 15:40:02",
+            "empno": "41853",
+            "name": "PH\u1ea0M TR\u01af\u1edcNG GIANG",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "41853-20260429-034133PM",
+            "item_count": 15,
+            "created_at": "2026-04-29 15:41:33",
+            "empno": "41853",
+            "name": "PH\u1ea0M TR\u01af\u1edcNG GIANG",
+            "dept": "VVG0DVDV02",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "42424-20260413-101926AM",
+            "item_count": 13,
+            "created_at": "2026-04-13 10:19:26",
+            "empno": "42424",
+            "name": "TR\u1ea6N XU\u00c2N TO\u1ea2N",
+            "dept": "VVG0DVDT01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "42424-20260413-102547AM",
+            "item_count": 13,
+            "created_at": "2026-04-13 10:25:47",
+            "empno": "42424",
+            "name": "TR\u1ea6N XU\u00c2N TO\u1ea2N",
+            "dept": "VVG0DVDT01",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "42448-20260413-103657AM",
+            "item_count": 316,
+            "created_at": "2026-04-13 10:36:57",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260413-103713AM",
+            "item_count": 304,
+            "created_at": "2026-04-13 10:37:13",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260414-015939PM",
+            "item_count": 285,
+            "created_at": "2026-04-14 13:59:39",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260416-085144AM",
+            "item_count": 240,
+            "created_at": "2026-04-16 08:51:44",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260417-080918AM",
+            "item_count": 344,
+            "created_at": "2026-04-17 08:09:18",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260420-082853AM",
+            "item_count": 137,
+            "created_at": "2026-04-20 08:28:53",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260420-083144AM",
+            "item_count": 313,
+            "created_at": "2026-04-20 08:31:44",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260422-082230AM",
+            "item_count": 309,
+            "created_at": "2026-04-22 08:22:30",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-075752AM",
+            "item_count": 411,
+            "created_at": "2026-04-23 07:57:52",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-080148AM",
+            "item_count": 315,
+            "created_at": "2026-04-23 08:01:48",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-080814AM",
+            "item_count": 315,
+            "created_at": "2026-04-23 08:08:14",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-080848AM",
+            "item_count": 193,
+            "created_at": "2026-04-23 08:08:48",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-082326AM",
+            "item_count": 352,
+            "created_at": "2026-04-23 08:23:26",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260423-082335AM",
+            "item_count": 193,
+            "created_at": "2026-04-23 08:23:35",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260424-074700AM",
+            "item_count": 382,
+            "created_at": "2026-04-24 07:47:00",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260429-075956AM",
+            "item_count": 264,
+            "created_at": "2026-04-29 07:59:56",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260429-080006AM",
+            "item_count": 143,
+            "created_at": "2026-04-29 08:00:06",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260502-075409AM",
+            "item_count": 344,
+            "created_at": "2026-05-02 07:54:09",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260502-080742AM",
+            "item_count": 277,
+            "created_at": "2026-05-02 08:07:42",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260505-090751AM",
+            "item_count": 224,
+            "created_at": "2026-05-05 09:07:51",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260507-085541AM",
+            "item_count": 229,
+            "created_at": "2026-05-07 08:55:41",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260507-085557AM",
+            "item_count": 329,
+            "created_at": "2026-05-07 08:55:57",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260509-074822AM",
+            "item_count": 224,
+            "created_at": "2026-05-09 07:48:22",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260511-073906AM",
+            "item_count": 346,
+            "created_at": "2026-05-11 07:39:06",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "42448-20260511-074223AM",
+            "item_count": 322,
+            "created_at": "2026-05-11 07:42:23",
+            "empno": "42448",
+            "name": "NGUY\u1ec4N NG\u1eccC TUY\u1ebeT H\u01af\u01a0NG",
+            "dept": "VVG0PLPL",
+            "high_dept": "VVG0PL"
+        },
+        {
+            "folder_name": "P000403-20260425-034456PM",
+            "item_count": 9,
+            "created_at": "2026-04-25 15:44:56",
+            "empno": "P000403",
+            "name": "S\u1ef2 TH\u1eca NH\u1ecaT",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260413-095159AM",
+            "item_count": 20,
+            "created_at": "2026-04-13 09:51:59",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260416-103033AM",
+            "item_count": 20,
+            "created_at": "2026-04-16 10:30:33",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260417-101832AM",
+            "item_count": 2,
+            "created_at": "2026-04-17 10:18:32",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260420-013335PM",
+            "item_count": 16,
+            "created_at": "2026-04-20 13:33:35",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260420-013813PM",
+            "item_count": 14,
+            "created_at": "2026-04-20 13:38:13",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260420-014042PM",
+            "item_count": 13,
+            "created_at": "2026-04-20 13:40:42",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260420-014903PM",
+            "item_count": 1,
+            "created_at": "2026-04-20 13:49:03",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260421-101514AM",
+            "item_count": 8,
+            "created_at": "2026-04-21 10:15:14",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260422-111402AM",
+            "item_count": 10,
+            "created_at": "2026-04-22 11:14:02",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260424-080130AM",
+            "item_count": 10,
+            "created_at": "2026-04-24 08:01:30",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260428-024116PM",
+            "item_count": 12,
+            "created_at": "2026-04-28 14:41:16",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260428-024354PM",
+            "item_count": 9,
+            "created_at": "2026-04-28 14:43:54",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260428-024635PM",
+            "item_count": 9,
+            "created_at": "2026-04-28 14:46:35",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260429-085718AM",
+            "item_count": 6,
+            "created_at": "2026-04-29 08:57:18",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260505-013116PM",
+            "item_count": 15,
+            "created_at": "2026-05-05 13:31:16",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260508-014910PM",
+            "item_count": 5,
+            "created_at": "2026-05-08 13:49:10",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "P003733-20260509-103857AM",
+            "item_count": 7,
+            "created_at": "2026-05-09 10:38:57",
+            "empno": "P003733",
+            "name": "NGUY\u1ec4N VI\u1ec6T TRINH",
+            "dept": "VAW0PLPL",
+            "high_dept": "VAW0PL"
+        },
+        {
+            "folder_name": "TW2024032-20260413-015003PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 13:50:03",
+            "empno": "TW2024032",
+            "name": "\u8449\u5a77\u5b9c (Manon Yeh)",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "TW2024032-20260413-015141PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 13:51:41",
+            "empno": "TW2024032",
+            "name": "\u8449\u5a77\u5b9c (Manon Yeh)",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "TW2024032-20260413-015957PM",
+            "item_count": 5,
+            "created_at": "2026-04-13 13:59:57",
+            "empno": "TW2024032",
+            "name": "\u8449\u5a77\u5b9c (Manon Yeh)",
+            "dept": "VVG0DVDV04",
+            "high_dept": "VVG0DV"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-010056PM",
+            "item_count": 3,
+            "created_at": "2026-04-28 13:00:56",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-010802PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:08:02",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-011253PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:12:53",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-011313PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:13:13",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-011529PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:15:29",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-011916PM",
+            "item_count": 1,
+            "created_at": "2026-04-28 13:19:16",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-100357AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:03:57",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-101237AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:12:37",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-101346AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 10:13:46",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-111758AM",
+            "item_count": 1,
+            "created_at": "2026-04-28 11:17:58",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        },
+        {
+            "folder_name": "vgdemo2-20260428-125826PM",
+            "item_count": 3,
+            "created_at": "2026-04-28 12:58:26",
+            "empno": "vgdemo2",
+            "name": "vgdemo2",
+            "dept": "TEST",
+            "high_dept": "TEST"
+        }
+    ]
 }
